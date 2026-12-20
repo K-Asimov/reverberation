@@ -2,6 +2,15 @@
 
 잔향은 macOS에서 풍경과 음악을 함께 재생하는 앱이다. 영어 이름은 Janhyang이다. 작은 창에 장면이 뜨고, 장면마다 배경, 움직임, 음악이 함께 바뀐다.
 
+## 화면
+
+<p align="center">
+  <img src="docs/screenshots/paradise.png" width="240" alt="열대 해변 · 무지개 낙원" />
+  <img src="docs/screenshots/paradise-controls.png" width="240" alt="조작부가 보이는 잔향 창" />
+</p>
+
+![운해 · 황금빛 항로](docs/screenshots/citadel.png)
+
 ## 기능
 
 - 장면 22개를 메뉴나 방향키로 고른다.
