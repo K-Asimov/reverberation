@@ -1,0 +1,135 @@
+{
+  "order": 3,
+  "title": "하늘섬 · 구름 위의 꽃밭",
+  "titleEn": "Sky Island · Flower Field on Clouds",
+  "image": "islands",
+  "track": "islands",
+  "song": "바람의 계단",
+  "songEn": "Wind Stairs",
+  "icon": "cloud.sun.fill",
+  "waves": false,
+  "wide": false,
+  "objects": [
+    {
+      "type": "stream",
+      "path": [
+        [
+          775,
+          358
+        ],
+        [
+          779,
+          480
+        ],
+        [
+          774,
+          615
+        ]
+      ],
+      "period": 0.54,
+      "count": 4
+    },
+    {
+      "type": "breeze",
+      "at": [
+        -180,
+        1930
+      ],
+      "size": [
+        1360,
+        650
+      ],
+      "count": 28
+    },
+    {
+      "type": "sparkle",
+      "at": [
+        25,
+        1600
+      ],
+      "size": [
+        670,
+        110
+      ],
+      "count": 36
+    },
+    {
+      "type": "swallow",
+      "path": [
+        [
+          175,
+          780
+        ],
+        [
+          350,
+          510
+        ],
+        [
+          1320,
+          520
+        ],
+        [
+          1230,
+          900
+        ],
+        [
+          1140,
+          1280
+        ],
+        [
+          0,
+          1050
+        ],
+        [
+          175,
+          780
+        ]
+      ],
+      "period": 13,
+      "scale": 1.52,
+      "flap": 1.85,
+      "phase": 0
+    },
+    {
+      "type": "clouds",
+      "at": [
+        80,
+        1090
+      ],
+      "size": [
+        1270,
+        420
+      ],
+      "delta": [
+        570,
+        -55
+      ],
+      "period": 16,
+      "count": 5,
+      "alpha": 0.39,
+      "color": "white"
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        485,
+        2280
+      ],
+      "period": 11,
+      "flap": 0.34,
+      "color": "pink",
+      "phase": 0.45
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        1028,
+        2045
+      ],
+      "period": 13,
+      "flap": 0.39,
+      "color": "yellow",
+      "phase": 0.82
+    }
+  ]
+}

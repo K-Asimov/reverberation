@@ -1,0 +1,192 @@
+{
+  "order": 20,
+  "title": "겨울 · 노을빛 산장",
+  "titleEn": "Winter · Sunset Cabin",
+  "image": "hearth",
+  "track": "hearth",
+  "song": "눈꽃 오르골",
+  "songEn": "Snowflake Music Box",
+  "icon": "snowflake",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "smoke",
+      "at": [
+        1546,
+        253
+      ],
+      "delta": [
+        -159,
+        -276
+      ],
+      "count": 25,
+      "period": 11,
+      "width": 72
+    },
+    {
+      "type": "light",
+      "at": [
+        1127,
+        612
+      ],
+      "size": [
+        205,
+        174
+      ],
+      "color": "amber",
+      "period": 5,
+      "fade": [
+        0.015,
+        0.35,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        1222,
+        454
+      ],
+      "size": [
+        205,
+        174
+      ],
+      "color": "amber",
+      "period": 6,
+      "fade": [
+        0.015,
+        0.35,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        1369,
+        605
+      ],
+      "size": [
+        205,
+        174
+      ],
+      "color": "amber",
+      "period": 7,
+      "fade": [
+        0.015,
+        0.35,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        1578,
+        614
+      ],
+      "size": [
+        205,
+        174
+      ],
+      "color": "amber",
+      "period": 4,
+      "fade": [
+        0.015,
+        0.35,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        665,
+        797
+      ],
+      "size": [
+        48,
+        58
+      ],
+      "count": 15,
+      "color": "sun",
+      "delta": [
+        12,
+        8
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        745,
+        890
+      ],
+      "size": [
+        83,
+        49
+      ],
+      "count": 19,
+      "color": "gold",
+      "delta": [
+        -18,
+        9
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        660,
+        985
+      ],
+      "size": [
+        134,
+        95
+      ],
+      "count": 28,
+      "color": "gold",
+      "delta": [
+        -18,
+        10
+      ]
+    },
+    {
+      "type": "snow",
+      "at": [
+        -90,
+        -40
+      ],
+      "size": [
+        2270,
+        1160
+      ],
+      "count": 275,
+      "delta": [
+        -112,
+        0
+      ],
+      "period": 17,
+      "scale": 0.78
+    },
+    {
+      "type": "snow",
+      "at": [
+        -90,
+        -40
+      ],
+      "size": [
+        2270,
+        1160
+      ],
+      "count": 84,
+      "delta": [
+        -194,
+        0
+      ],
+      "period": 9,
+      "scale": 1.47,
+      "opacity": 0.74
+    }
+  ]
+}

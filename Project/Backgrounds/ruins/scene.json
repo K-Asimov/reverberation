@@ -1,0 +1,109 @@
+{
+  "order": 16,
+  "title": "유적 · 모래빛 회랑",
+  "titleEn": "Ruins · Sand-colored Corridor",
+  "image": "ruins",
+  "track": "ruins",
+  "song": "오래된 메아리",
+  "songEn": "Old Echo",
+  "icon": "sun.max.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "light",
+      "at": [
+        350,
+        458
+      ],
+      "size": [
+        410,
+        660
+      ],
+      "color": "gold",
+      "period": 12
+    },
+    {
+      "type": "light",
+      "at": [
+        1410,
+        750
+      ],
+      "size": [
+        930,
+        450
+      ],
+      "color": "gold",
+      "period": 17
+    },
+    {
+      "type": "flecks",
+      "at": [
+        45,
+        380
+      ],
+      "size": [
+        393,
+        410
+      ],
+      "count": 65,
+      "color": "gold",
+      "delta": [
+        88,
+        -135
+      ]
+    },
+    {
+      "type": "flecks",
+      "at": [
+        670,
+        502
+      ],
+      "size": [
+        970,
+        490
+      ],
+      "count": 70,
+      "color": "gold",
+      "delta": [
+        141,
+        -98
+      ]
+    },
+    {
+      "type": "smoke",
+      "at": [
+        -40,
+        768
+      ],
+      "delta": [
+        847,
+        28
+      ],
+      "width": 98,
+      "color": "gold",
+      "count": 11,
+      "period": 11
+    },
+    {
+      "type": "motes",
+      "at": [
+        285,
+        289
+      ],
+      "size": [
+        265,
+        184
+      ],
+      "count": 29,
+      "delta": [
+        -213,
+        264
+      ],
+      "scale": 1.45,
+      "color": "amber",
+      "period": 5,
+      "maxPeriod": 9
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "order": 21,
+  "title": "언덕 · 분홍빛 비행운",
+  "titleEn": "Hill · Pink Contrail",
+  "image": "skytrail",
+  "track": "skytrail",
+  "song": "구름 너머로",
+  "songEn": "Beyond the Clouds",
+  "icon": "airplane",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "contrail",
+      "path": [
+        [
+          808,
+          507
+        ],
+        [
+          841,
+          258
+        ],
+        [
+          1640,
+          345
+        ],
+        [
+          2010,
+          -85
+        ]
+      ],
+      "period": 55,
+      "width": 7,
+      "phase": 0.34,
+      "scale": 1.1,
+      "color": "pink"
+    },
+    {
+      "type": "flecks",
+      "at": [
+        461,
+        726
+      ],
+      "size": [
+        1428,
+        153
+      ],
+      "count": 97,
+      "color": "gold",
+      "period": 3,
+      "maxPeriod": 10
+    },
+    {
+      "type": "water",
+      "at": [
+        1631,
+        954
+      ],
+      "size": [
+        174,
+        27
+      ],
+      "count": 27,
+      "color": "gold",
+      "delta": [
+        14,
+        3
+      ]
+    },
+    {
+      "type": "motes",
+      "at": [
+        150,
+        986
+      ],
+      "size": [
+        1724,
+        112
+      ],
+      "count": 29,
+      "color": "amber",
+      "delta": [
+        94,
+        -52
+      ],
+      "opacity": 0.53
+    },
+    {
+      "type": "swallow",
+      "path": [
+        [
+          552,
+          381
+        ],
+        [
+          804,
+          201
+        ],
+        [
+          1670,
+          412
+        ],
+        [
+          1460,
+          515
+        ],
+        [
+          1250,
+          618
+        ],
+        [
+          300,
+          561
+        ],
+        [
+          552,
+          381
+        ]
+      ],
+      "period": 14,
+      "scale": 1.04,
+      "flap": 1.85,
+      "phase": 0
+    },
+    {
+      "type": "clouds",
+      "at": [
+        310,
+        338
+      ],
+      "size": [
+        1400,
+        318
+      ],
+      "delta": [
+        480,
+        -30
+      ],
+      "period": 18,
+      "count": 5,
+      "alpha": 0.42,
+      "color": "pink"
+    },
+    {
+      "type": "breeze",
+      "at": [
+        -170,
+        924
+      ],
+      "size": [
+        910,
+        189
+      ],
+      "count": 24,
+      "speed": 0.6,
+      "color": "amber"
+    }
+  ]
+}

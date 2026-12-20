@@ -1,0 +1,153 @@
+{
+  "order": 17,
+  "title": "궤도 · 구름의 고리",
+  "titleEn": "Orbit · Ring of Clouds",
+  "image": "halo",
+  "track": "halo",
+  "song": "백색 궤도",
+  "songEn": "White Orbit",
+  "icon": "circle.dotted",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "flecks",
+      "at": [
+        766,
+        582
+      ],
+      "size": [
+        457,
+        166
+      ],
+      "count": 70,
+      "color": "gold",
+      "delta": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "flecks",
+      "at": [
+        530,
+        762
+      ],
+      "size": [
+        331,
+        96
+      ],
+      "count": 35,
+      "color": "ice",
+      "delta": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          260,
+          763
+        ],
+        [
+          410,
+          567
+        ],
+        [
+          608,
+          407
+        ],
+        [
+          826,
+          298
+        ],
+        [
+          1070,
+          257
+        ],
+        [
+          1313,
+          247
+        ]
+      ],
+      "period": 19
+    },
+    {
+      "type": "light",
+      "at": [
+        1614,
+        295
+      ],
+      "size": [
+        515,
+        549
+      ],
+      "color": "white",
+      "period": 13
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          420,
+          972
+        ],
+        [
+          882,
+          930
+        ],
+        [
+          1315,
+          750
+        ],
+        [
+          1612,
+          516
+        ],
+        [
+          1705,
+          276
+        ],
+        [
+          1556,
+          160
+        ]
+      ],
+      "period": 17,
+      "count": 5,
+      "size": [
+        52,
+        17
+      ],
+      "color": "ice",
+      "fade": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "clouds",
+      "at": [
+        120,
+        688
+      ],
+      "size": [
+        820,
+        410
+      ],
+      "delta": [
+        495,
+        -88
+      ],
+      "period": 16,
+      "count": 5,
+      "alpha": 0.39,
+      "color": "white"
+    }
+  ]
+}

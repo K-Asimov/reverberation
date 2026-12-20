@@ -1,0 +1,232 @@
+{
+  "order": 6,
+  "title": "공중도시 · 바다 위의 정원",
+  "titleEn": "Sky City · Garden on the Sea",
+  "image": "harbor",
+  "track": "harbor",
+  "song": "돛을 펼치는 시간",
+  "songEn": "Time to Unfurl the Sails",
+  "icon": "sailboat.fill",
+  "waves": true,
+  "wide": false,
+  "objects": [
+    {
+      "type": "sparkle",
+      "at": [
+        30,
+        1700
+      ],
+      "size": [
+        285,
+        420
+      ],
+      "count": 80
+    },
+    {
+      "type": "sparkle",
+      "at": [
+        760,
+        2080
+      ],
+      "size": [
+        630,
+        330
+      ],
+      "count": 36
+    },
+    {
+      "type": "breeze",
+      "at": [
+        200,
+        350
+      ],
+      "size": [
+        1050,
+        880
+      ],
+      "count": 28,
+      "color": "pink"
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          200,
+          908
+        ],
+        [
+          480,
+          704
+        ],
+        [
+          910,
+          824
+        ],
+        [
+          1300,
+          1100
+        ],
+        [
+          920,
+          1300
+        ],
+        [
+          340,
+          1270
+        ],
+        [
+          200,
+          908
+        ]
+      ],
+      "period": 14,
+      "scale": 0.53,
+      "flap": 2.8,
+      "phase": 0,
+      "opacity": 0.84
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          240,
+          1050
+        ],
+        [
+          510,
+          832
+        ],
+        [
+          880,
+          930
+        ],
+        [
+          1180,
+          1160
+        ],
+        [
+          870,
+          1370
+        ],
+        [
+          405,
+          1400
+        ],
+        [
+          240,
+          1050
+        ]
+      ],
+      "period": 14,
+      "scale": 0.38,
+      "flap": 3.33,
+      "phase": 0.53,
+      "opacity": 0.84
+    },
+    {
+      "type": "tide",
+      "path": [
+        [
+          -60,
+          2070
+        ],
+        [
+          150,
+          2180
+        ],
+        [
+          340,
+          2280
+        ],
+        [
+          586,
+          2385
+        ],
+        [
+          885,
+          2480
+        ],
+        [
+          1200,
+          2575
+        ]
+      ],
+      "delta": [
+        -78,
+        151
+      ],
+      "width": 33,
+      "alpha": 0.85,
+      "period": 13,
+      "count": 3,
+      "color": "ice"
+    },
+    {
+      "type": "tide",
+      "path": [
+        [
+          -60,
+          2220
+        ],
+        [
+          160,
+          2370
+        ],
+        [
+          344,
+          2460
+        ],
+        [
+          572,
+          2580
+        ]
+      ],
+      "delta": [
+        -67,
+        122
+      ],
+      "width": 24,
+      "alpha": 0.91,
+      "period": 10,
+      "count": 3,
+      "color": "ice"
+    },
+    {
+      "type": "ripples",
+      "at": [
+        710,
+        2114
+      ],
+      "size": [
+        661,
+        173
+      ],
+      "color": "ice",
+      "count": 43,
+      "delta": [
+        24,
+        31
+      ],
+      "opacity": 0.85
+    },
+    {
+      "type": "clouds",
+      "at": [
+        70,
+        720
+      ],
+      "size": [
+        1190,
+        555
+      ],
+      "delta": [
+        465,
+        -30
+      ],
+      "period": 18,
+      "count": 5,
+      "alpha": 0.27,
+      "color": "white"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "order": 14,
+  "title": "협곡 · 두 개의 달",
+  "titleEn": "Canyon · Two Moons",
+  "image": "valley",
+  "track": "valley",
+  "song": "능선 너머",
+  "songEn": "Beyond the Ridge",
+  "icon": "mountain.2.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "meteor",
+      "path": [
+        [
+          1280,
+          43
+        ],
+        [
+          720,
+          267
+        ]
+      ],
+      "period": 24
+    },
+    {
+      "type": "light",
+      "at": [
+        1840,
+        380
+      ],
+      "size": [
+        930,
+        690
+      ],
+      "color": "gold",
+      "period": 16
+    },
+    {
+      "type": "flecks",
+      "at": [
+        -80,
+        716
+      ],
+      "size": [
+        1710,
+        407
+      ],
+      "count": 58,
+      "color": "gold",
+      "delta": [
+        260,
+        -142
+      ]
+    },
+    {
+      "type": "flecks",
+      "at": [
+        1000,
+        60
+      ],
+      "size": [
+        800,
+        220
+      ],
+      "count": 21,
+      "color": "white",
+      "delta": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          408,
+          225
+        ],
+        [
+          773,
+          330
+        ],
+        [
+          1230,
+          235
+        ],
+        [
+          1580,
+          350
+        ],
+        [
+          1350,
+          516
+        ],
+        [
+          884,
+          435
+        ],
+        [
+          408,
+          225
+        ]
+      ],
+      "period": 19,
+      "scale": 0.29,
+      "flap": 2.8,
+      "phase": 0,
+      "opacity": 0.84
+    },
+    {
+      "type": "clouds",
+      "at": [
+        825,
+        330
+      ],
+      "size": [
+        1040,
+        245
+      ],
+      "delta": [
+        -470,
+        10
+      ],
+      "period": 16,
+      "count": 5,
+      "alpha": 0.39,
+      "color": "white"
+    },
+    {
+      "type": "balloon",
+      "path": [
+        [
+          590,
+          568
+        ],
+        [
+          1860,
+          181
+        ]
+      ],
+      "scale": 0.61,
+      "period": 75,
+      "phase": 0.52
+    }
+  ]
+}

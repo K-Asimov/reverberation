@@ -1,0 +1,252 @@
+{
+  "order": 9,
+  "title": "열대 해변 · 무지개 낙원",
+  "titleEn": "Tropical Beach · Rainbow Paradise",
+  "image": "paradise",
+  "track": "paradise",
+  "song": "존재하지 않는 낙원",
+  "songEn": "Paradise That Does Not Exist",
+  "icon": "sun.horizon.fill",
+  "waves": true,
+  "wide": false,
+  "objects": [
+    {
+      "type": "clouds",
+      "at": [
+        120,
+        20
+      ],
+      "size": [
+        1200,
+        660
+      ],
+      "delta": [
+        520,
+        -32
+      ],
+      "period": 13,
+      "count": 7,
+      "alpha": 0.62,
+      "color": "pink"
+    },
+    {
+      "type": "clouds",
+      "at": [
+        360,
+        480
+      ],
+      "size": [
+        1040,
+        740
+      ],
+      "delta": [
+        420,
+        -38
+      ],
+      "period": 15,
+      "count": 6,
+      "alpha": 0.56,
+      "color": "sun"
+    },
+    {
+      "type": "water",
+      "at": [
+        930,
+        1520
+      ],
+      "size": [
+        330,
+        900
+      ],
+      "count": 72,
+      "color": "gold",
+      "delta": [
+        -24,
+        38
+      ],
+      "opacity": 0.68
+    },
+    {
+      "type": "water",
+      "at": [
+        240,
+        1590
+      ],
+      "size": [
+        270,
+        380
+      ],
+      "count": 36,
+      "color": "amber",
+      "delta": [
+        -16,
+        20
+      ],
+      "opacity": 0.56
+    },
+    {
+      "type": "light",
+      "at": [
+        1280,
+        260
+      ],
+      "size": [
+        440,
+        440
+      ],
+      "color": "amber",
+      "period": 14,
+      "fade": [
+        0.02,
+        0.16,
+        0.04,
+        0.02
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        1100,
+        1485
+      ],
+      "size": [
+        340,
+        220
+      ],
+      "color": "sun",
+      "period": 11,
+      "fade": [
+        0.02,
+        0.24,
+        0.04,
+        0.02
+      ],
+      "swing": 24
+    },
+    {
+      "type": "light",
+      "at": [
+        300,
+        1370
+      ],
+      "size": [
+        240,
+        160
+      ],
+      "color": "amber",
+      "period": 6.5,
+      "fade": [
+        0.02,
+        0.3,
+        0.05,
+        0.02
+      ]
+    },
+    {
+      "type": "tide",
+      "path": [
+        [
+          804,
+          1589
+        ],
+        [
+          954,
+          1632
+        ],
+        [
+          1014,
+          1740
+        ],
+        [
+          934,
+          1910
+        ],
+        [
+          797,
+          2070
+        ],
+        [
+          580,
+          2255
+        ],
+        [
+          327,
+          2440
+        ],
+        [
+          103,
+          2605
+        ]
+      ],
+      "delta": [
+        -226,
+        37
+      ],
+      "width": 37,
+      "alpha": 0.88,
+      "period": 12,
+      "count": 3,
+      "color": "sun"
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          434,
+          1001
+        ],
+        [
+          673,
+          818
+        ],
+        [
+          1050,
+          791
+        ],
+        [
+          1342,
+          898
+        ],
+        [
+          1224,
+          1044
+        ],
+        [
+          966,
+          1125
+        ],
+        [
+          626,
+          1110
+        ],
+        [
+          434,
+          1001
+        ]
+      ],
+      "period": 23,
+      "scale": 0.4,
+      "flap": 3.2,
+      "opacity": 0.82
+    },
+    {
+      "type": "fireflies",
+      "at": [
+        54,
+        1378
+      ],
+      "size": [
+        441,
+        236
+      ],
+      "count": 16,
+      "delta": [
+        55,
+        70
+      ],
+      "period": 10,
+      "color": "gold",
+      "scale": 0.84
+    }
+  ]
+}

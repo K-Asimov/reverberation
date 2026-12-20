@@ -1,0 +1,205 @@
+{
+  "order": 15,
+  "title": "석호 · 돌기둥의 정원",
+  "titleEn": "Lagoon · Garden of Stone Pillars",
+  "image": "lagoon",
+  "track": "lagoon",
+  "song": "물빛 산책",
+  "songEn": "Waterlight Walk",
+  "icon": "water.waves",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "water",
+      "at": [
+        680,
+        784
+      ],
+      "size": [
+        418,
+        122
+      ],
+      "count": 62,
+      "color": "white",
+      "delta": [
+        -36,
+        15
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        819,
+        636
+      ],
+      "size": [
+        308,
+        55
+      ],
+      "count": 29,
+      "color": "white",
+      "delta": [
+        24,
+        11
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        1374,
+        116
+      ],
+      "size": [
+        665,
+        552
+      ],
+      "color": "white",
+      "period": 14
+    },
+    {
+      "type": "rings",
+      "at": [
+        940,
+        971
+      ],
+      "size": [
+        258,
+        46
+      ],
+      "period": 5,
+      "count": 3,
+      "alpha": 0.56,
+      "stroke": 3,
+      "scale": 1
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          420,
+          334
+        ],
+        [
+          715,
+          253
+        ],
+        [
+          1050,
+          335
+        ],
+        [
+          1460,
+          215
+        ],
+        [
+          1280,
+          430
+        ],
+        [
+          1010,
+          522
+        ],
+        [
+          620,
+          482
+        ],
+        [
+          420,
+          334
+        ]
+      ],
+      "period": 16,
+      "scale": 0.32,
+      "flap": 2.8,
+      "phase": 0,
+      "opacity": 0.84
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          560,
+          260
+        ],
+        [
+          860,
+          391
+        ],
+        [
+          1160,
+          404
+        ],
+        [
+          1370,
+          320
+        ],
+        [
+          1130,
+          197
+        ],
+        [
+          804,
+          250
+        ],
+        [
+          560,
+          260
+        ]
+      ],
+      "period": 19,
+      "scale": 0.23,
+      "flap": 3.13,
+      "phase": 0.33,
+      "opacity": 0.84
+    },
+    {
+      "type": "ripples",
+      "at": [
+        690,
+        826
+      ],
+      "size": [
+        397,
+        157
+      ],
+      "color": "ice",
+      "count": 33,
+      "delta": [
+        24,
+        31
+      ],
+      "opacity": 0.85
+    },
+    {
+      "type": "clouds",
+      "at": [
+        515,
+        82
+      ],
+      "size": [
+        920,
+        384
+      ],
+      "delta": [
+        409,
+        -30
+      ],
+      "period": 18,
+      "count": 5,
+      "alpha": 0.42,
+      "color": "white"
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        290,
+        905
+      ],
+      "period": 12,
+      "flap": 0.41,
+      "color": "gold",
+      "phase": 0.56
+    }
+  ]
+}

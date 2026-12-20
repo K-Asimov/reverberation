@@ -1,0 +1,110 @@
+{
+  "order": 4,
+  "title": "초원 · 오후의 피크닉",
+  "titleEn": "Meadow · Afternoon Picnic",
+  "image": "meadow",
+  "track": "meadow",
+  "song": "풀잎 사이로",
+  "songEn": "Through the Grass",
+  "icon": "leaf.fill",
+  "waves": false,
+  "wide": false,
+  "objects": [
+    {
+      "type": "breeze",
+      "at": [
+        -200,
+        1550
+      ],
+      "size": [
+        1500,
+        1030
+      ],
+      "count": 28
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        290,
+        2220
+      ],
+      "color": "yellow",
+      "period": 8,
+      "flap": 0.31,
+      "phase": 0.0
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        735,
+        2016
+      ],
+      "color": "white",
+      "period": 9,
+      "flap": 0.35,
+      "phase": 0.33
+    },
+    {
+      "type": "butterfly",
+      "at": [
+        1180,
+        1812
+      ],
+      "color": "white",
+      "period": 10,
+      "flap": 0.39,
+      "phase": 0.66
+    },
+    {
+      "type": "balloon",
+      "path": [
+        [
+          -90,
+          714
+        ],
+        [
+          1530,
+          290
+        ]
+      ],
+      "scale": 1.13,
+      "period": 67,
+      "phase": 0.32
+    },
+    {
+      "type": "balloon",
+      "path": [
+        [
+          -70,
+          995
+        ],
+        [
+          1510,
+          720
+        ]
+      ],
+      "scale": 0.61,
+      "period": 86,
+      "phase": 0.68
+    },
+    {
+      "type": "clouds",
+      "at": [
+        10,
+        180
+      ],
+      "size": [
+        1150,
+        500
+      ],
+      "delta": [
+        560,
+        -30
+      ],
+      "period": 18,
+      "count": 5,
+      "alpha": 0.37,
+      "color": "white"
+    }
+  ]
+}

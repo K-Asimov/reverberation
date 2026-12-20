@@ -1,0 +1,317 @@
+{
+  "order": 18,
+  "title": "운해 · 황금빛 항로",
+  "titleEn": "Sea of Clouds · Golden Route",
+  "image": "citadel",
+  "track": "citadel",
+  "song": "빛의 물길",
+  "songEn": "Path of Light",
+  "icon": "cloud.sun.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "clouds",
+      "at": [
+        -40,
+        300
+      ],
+      "size": [
+        700,
+        560
+      ],
+      "delta": [
+        480,
+        -24
+      ],
+      "period": 14,
+      "count": 5,
+      "alpha": 0.32,
+      "color": "white"
+    },
+    {
+      "type": "clouds",
+      "at": [
+        1420,
+        250
+      ],
+      "size": [
+        520,
+        400
+      ],
+      "delta": [
+        -390,
+        18
+      ],
+      "period": 16,
+      "count": 4,
+      "alpha": 0.27,
+      "color": "ice"
+    },
+    {
+      "type": "light",
+      "at": [
+        586,
+        160
+      ],
+      "size": [
+        780,
+        420
+      ],
+      "color": "gold",
+      "period": 12,
+      "fade": [
+        0.03,
+        0.22,
+        0.38,
+        0.22,
+        0.03
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        500,
+        320
+      ],
+      "size": [
+        190,
+        750
+      ],
+      "count": 88,
+      "color": "gold",
+      "delta": [
+        -12,
+        36
+      ],
+      "opacity": 0.78
+    },
+    {
+      "type": "motes",
+      "at": [
+        450,
+        200
+      ],
+      "size": [
+        300,
+        560
+      ],
+      "count": 22,
+      "color": "amber",
+      "delta": [
+        28,
+        70
+      ],
+      "opacity": 0.38
+    },
+    {
+      "type": "flecks",
+      "at": [
+        1010,
+        440
+      ],
+      "size": [
+        230,
+        110
+      ],
+      "count": 34,
+      "color": "gold",
+      "period": 3,
+      "maxPeriod": 8
+    },
+    {
+      "type": "flecks",
+      "at": [
+        1080,
+        700
+      ],
+      "size": [
+        250,
+        170
+      ],
+      "count": 40,
+      "color": "gold",
+      "period": 3,
+      "maxPeriod": 9
+    },
+    {
+      "type": "flecks",
+      "at": [
+        1320,
+        820
+      ],
+      "size": [
+        250,
+        200
+      ],
+      "count": 42,
+      "color": "gold",
+      "period": 3,
+      "maxPeriod": 9
+    },
+    {
+      "type": "flecks",
+      "at": [
+        1620,
+        580
+      ],
+      "size": [
+        280,
+        470
+      ],
+      "count": 78,
+      "color": "gold",
+      "period": 2.6,
+      "maxPeriod": 8
+    },
+    {
+      "type": "sailboat",
+      "path": [
+        [
+          568,
+          498
+        ],
+        [
+          723,
+          1150
+        ]
+      ],
+      "period": 60,
+      "count": 2,
+      "phase": 0.22,
+      "scale": 0.2,
+      "color": "gold"
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          210,
+          316
+        ],
+        [
+          502,
+          220
+        ],
+        [
+          884,
+          238
+        ],
+        [
+          1220,
+          194
+        ],
+        [
+          1380,
+          228
+        ],
+        [
+          1170,
+          312
+        ],
+        [
+          780,
+          348
+        ],
+        [
+          390,
+          380
+        ],
+        [
+          210,
+          316
+        ]
+      ],
+      "period": 28,
+      "scale": 0.23,
+      "flap": 2.8,
+      "phase": 0,
+      "opacity": 0.84
+    },
+    {
+      "type": "bird",
+      "path": [
+        [
+          166,
+          350
+        ],
+        [
+          432,
+          267
+        ],
+        [
+          810,
+          278
+        ],
+        [
+          1160,
+          225
+        ],
+        [
+          1320,
+          262
+        ],
+        [
+          1130,
+          344
+        ],
+        [
+          720,
+          388
+        ],
+        [
+          320,
+          400
+        ],
+        [
+          166,
+          350
+        ]
+      ],
+      "period": 28,
+      "scale": 0.17,
+      "flap": 3.23,
+      "phase": 0.43,
+      "opacity": 0.84
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          909,
+          585
+        ],
+        [
+          1100,
+          680
+        ],
+        [
+          1320,
+          814
+        ],
+        [
+          1540,
+          954
+        ],
+        [
+          1700,
+          1060
+        ]
+      ],
+      "period": 30,
+      "count": 3,
+      "size": [
+        52,
+        17
+      ],
+      "color": "gold",
+      "fade": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}

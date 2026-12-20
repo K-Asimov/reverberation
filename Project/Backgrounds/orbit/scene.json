@@ -1,0 +1,157 @@
+{
+  "order": 1,
+  "title": "우주 · 고리 행성의 새벽",
+  "titleEn": "Space · Ringed Planet Dawn",
+  "image": "orbit",
+  "track": "orbit",
+  "song": "먼 궤도",
+  "songEn": "Distant Orbit",
+  "icon": "globe.americas.fill",
+  "waves": false,
+  "wide": false,
+  "objects": [
+    {
+      "type": "light",
+      "at": [
+        1268,
+        1425
+      ],
+      "size": [
+        810,
+        590
+      ],
+      "color": "sun",
+      "period": 13,
+      "fade": [
+        0.03,
+        0.48,
+        0.03
+      ]
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          -35,
+          1040
+        ],
+        [
+          730,
+          800
+        ],
+        [
+          1490,
+          472
+        ]
+      ],
+      "period": 17,
+      "count": 6,
+      "size": [
+        63,
+        10
+      ],
+      "angle": -0.38,
+      "fade": [
+        0,
+        0.93,
+        0.2,
+        0.82,
+        0
+      ]
+    },
+    {
+      "type": "motes",
+      "at": [
+        0,
+        1740
+      ],
+      "size": [
+        1440,
+        880
+      ],
+      "count": 74,
+      "color": "amber",
+      "delta": [
+        160,
+        -135
+      ]
+    },
+    {
+      "type": "clouds",
+      "at": [
+        20,
+        1420
+      ],
+      "size": [
+        1320,
+        410
+      ],
+      "delta": [
+        -630,
+        45
+      ],
+      "period": 16,
+      "count": 5,
+      "alpha": 0.39,
+      "color": "pink"
+    },
+    {
+      "type": "meteor",
+      "path": [
+        [
+          1350,
+          94
+        ],
+        [
+          758,
+          405
+        ]
+      ],
+      "period": 18
+    },
+    {
+      "type": "clouds",
+      "at": [
+        -110,
+        1490
+      ],
+      "size": [
+        1280,
+        310
+      ],
+      "delta": [
+        -490,
+        -30
+      ],
+      "period": 18,
+      "count": 5,
+      "alpha": 0.54,
+      "color": "sun"
+    },
+    {
+      "type": "contrail",
+      "path": [
+        [
+          -55,
+          1280
+        ],
+        [
+          380,
+          1192
+        ],
+        [
+          915,
+          1230
+        ],
+        [
+          1510,
+          960
+        ]
+      ],
+      "period": 48,
+      "width": 5,
+      "phase": 0.28,
+      "color": "gold"
+    }
+  ]
+}

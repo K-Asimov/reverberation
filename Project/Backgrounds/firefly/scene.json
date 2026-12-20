@@ -1,0 +1,96 @@
+{
+  "order": 19,
+  "title": "여름밤 · 반딧불 들길",
+  "titleEn": "Summer Night · Firefly Path",
+  "image": "firefly",
+  "track": "firefly",
+  "song": "풀벌레가 잠들기 전",
+  "songEn": "Before the Crickets Sleep",
+  "icon": "moon.stars.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "flecks",
+      "at": [
+        438,
+        0
+      ],
+      "size": [
+        1395,
+        206
+      ],
+      "count": 37,
+      "scale": 0.65,
+      "opacity": 0.59,
+      "color": "ice"
+    },
+    {
+      "type": "meteor",
+      "path": [
+        [
+          1580,
+          70
+        ],
+        [
+          910,
+          324
+        ]
+      ],
+      "period": 29
+    },
+    {
+      "type": "fireflies",
+      "at": [
+        0,
+        580
+      ],
+      "size": [
+        1850,
+        211
+      ],
+      "count": 63,
+      "delta": [
+        71,
+        47
+      ],
+      "period": 17,
+      "scale": 0.74
+    },
+    {
+      "type": "fireflies",
+      "at": [
+        914,
+        721
+      ],
+      "size": [
+        962,
+        340
+      ],
+      "count": 34,
+      "delta": [
+        105,
+        81
+      ],
+      "period": 14,
+      "scale": 1.23
+    },
+    {
+      "type": "fireflies",
+      "at": [
+        56,
+        698
+      ],
+      "size": [
+        726,
+        310
+      ],
+      "count": 14,
+      "delta": [
+        124,
+        66
+      ],
+      "period": 12
+    }
+  ]
+}

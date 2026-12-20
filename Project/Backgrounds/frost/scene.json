@@ -1,0 +1,78 @@
+{
+  "order": 11,
+  "title": "빙원 · 고리 아래 설원",
+  "titleEn": "Ice Field · Snow Plain under the Ring",
+  "image": "frost",
+  "track": "frost",
+  "song": "얼음 결정",
+  "songEn": "Ice Crystal",
+  "icon": "snowflake",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "convoy",
+      "path": [
+        [
+          -90,
+          1073
+        ],
+        [
+          1610,
+          855
+        ]
+      ],
+      "period": 142,
+      "count": 4,
+      "scale": 1.08
+    },
+    {
+      "type": "flecks",
+      "at": [
+        -250,
+        -180
+      ],
+      "size": [
+        2130,
+        1100
+      ],
+      "count": 112,
+      "color": "white",
+      "delta": [
+        350,
+        280
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        696,
+        223
+      ],
+      "size": [
+        560,
+        650
+      ],
+      "color": "white",
+      "period": 17
+    },
+    {
+      "type": "snow",
+      "at": [
+        -450,
+        -40
+      ],
+      "size": [
+        2400,
+        1170
+      ],
+      "delta": [
+        460,
+        0
+      ],
+      "count": 85,
+      "period": 13,
+      "scale": 1.38
+    }
+  ]
+}

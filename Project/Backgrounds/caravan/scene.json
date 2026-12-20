@@ -1,0 +1,101 @@
+{
+  "order": 12,
+  "title": "황혼 · 초승 행성의 행렬",
+  "titleEn": "Dusk · Crescent Planet Caravan",
+  "image": "caravan",
+  "track": "caravan",
+  "song": "느린 발걸음",
+  "songEn": "Slow Steps",
+  "icon": "sunset.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "convoy",
+      "path": [
+        [
+          -90,
+          1073
+        ],
+        [
+          1830,
+          748
+        ]
+      ],
+      "period": 190,
+      "count": 8,
+      "scale": 1.16
+    },
+    {
+      "type": "light",
+      "at": [
+        1770,
+        512
+      ],
+      "size": [
+        1020,
+        630
+      ],
+      "color": "gold",
+      "period": 13
+    },
+    {
+      "type": "flecks",
+      "at": [
+        0,
+        700
+      ],
+      "size": [
+        2100,
+        350
+      ],
+      "count": 64,
+      "color": "gold",
+      "delta": [
+        -340,
+        -48
+      ]
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          510,
+          155
+        ],
+        [
+          644,
+          116
+        ],
+        [
+          773,
+          139
+        ],
+        [
+          885,
+          213
+        ]
+      ],
+      "period": 18
+    },
+    {
+      "type": "clouds",
+      "at": [
+        0,
+        571
+      ],
+      "size": [
+        1620,
+        195
+      ],
+      "delta": [
+        610,
+        -25
+      ],
+      "period": 16,
+      "count": 5,
+      "alpha": 0.39,
+      "color": "gold"
+    }
+  ]
+}

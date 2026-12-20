@@ -1,0 +1,240 @@
+{
+  "order": 2,
+  "title": "극지 · 오로라 호수",
+  "titleEn": "Polar · Aurora Lake",
+  "image": "aurora",
+  "track": "aurora",
+  "song": "북쪽의 종",
+  "songEn": "Northern Bell",
+  "icon": "moon.stars.fill",
+  "waves": false,
+  "wide": false,
+  "objects": [
+    {
+      "type": "aurora",
+      "path": [
+        [
+          0,
+          403
+        ],
+        [
+          850,
+          863
+        ]
+      ],
+      "period": 10,
+      "count": 68,
+      "width": 25,
+      "amplitude": 58,
+      "frequency": 7,
+      "reflection": [
+        [
+          80,
+          2085
+        ],
+        [
+          780,
+          1560
+        ]
+      ]
+    },
+    {
+      "type": "aurora",
+      "path": [
+        [
+          820,
+          1160
+        ],
+        [
+          1435,
+          803
+        ]
+      ],
+      "period": 14,
+      "count": 68,
+      "width": 19,
+      "amplitude": 60,
+      "frequency": 3,
+      "phase": 0.33
+    },
+    {
+      "type": "meteor",
+      "path": [
+        [
+          1120,
+          35
+        ],
+        [
+          478,
+          405
+        ]
+      ],
+      "period": 19
+    },
+    {
+      "type": "light",
+      "at": [
+        270,
+        490
+      ],
+      "size": [
+        410,
+        510
+      ],
+      "color": "mint",
+      "period": 9,
+      "fade": [
+        0,
+        0.29,
+        0
+      ],
+      "phase": 0.0,
+      "swing": 116
+    },
+    {
+      "type": "light",
+      "at": [
+        720,
+        815
+      ],
+      "size": [
+        410,
+        510
+      ],
+      "color": "mint",
+      "period": 10,
+      "fade": [
+        0,
+        0.29,
+        0
+      ],
+      "phase": 0.25,
+      "swing": 116
+    },
+    {
+      "type": "light",
+      "at": [
+        1040,
+        1020
+      ],
+      "size": [
+        410,
+        510
+      ],
+      "color": "mint",
+      "period": 11,
+      "fade": [
+        0,
+        0.29,
+        0
+      ],
+      "phase": 0.5,
+      "swing": 116
+    },
+    {
+      "type": "light",
+      "at": [
+        504,
+        2040
+      ],
+      "size": [
+        410,
+        510
+      ],
+      "color": "mint",
+      "period": 12,
+      "fade": [
+        0,
+        0.29,
+        0
+      ],
+      "phase": 0.75,
+      "swing": 116
+    },
+    {
+      "type": "light",
+      "at": [
+        1241,
+        1446
+      ],
+      "size": [
+        28,
+        28
+      ],
+      "color": "red",
+      "period": 3,
+      "fade": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "ripples",
+      "at": [
+        80,
+        1450
+      ],
+      "size": [
+        600,
+        690
+      ],
+      "count": 36
+    },
+    {
+      "type": "motes",
+      "at": [
+        0,
+        0
+      ],
+      "size": [
+        1440,
+        900
+      ],
+      "count": 74,
+      "color": "white"
+    },
+    {
+      "type": "snow",
+      "at": [
+        -160,
+        -40
+      ],
+      "size": [
+        1630,
+        2660
+      ],
+      "delta": [
+        174,
+        0
+      ],
+      "period": 34,
+      "count": 66,
+      "scale": 1.65,
+      "opacity": 0.78
+    },
+    {
+      "type": "light",
+      "at": [
+        1137,
+        1668
+      ],
+      "size": [
+        134,
+        89
+      ],
+      "color": "amber",
+      "period": 8,
+      "fade": [
+        0.03,
+        0.28,
+        0.14,
+        0.37,
+        0.03
+      ]
+    }
+  ]
+}

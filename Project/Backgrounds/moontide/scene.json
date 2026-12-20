@@ -1,0 +1,240 @@
+{
+  "order": 8,
+  "title": "달빛 해변 · 푸른 파도",
+  "titleEn": "Moonlit Beach · Blue Waves",
+  "image": "moontide",
+  "track": "moontide",
+  "song": "달이 잠긴 바다",
+  "songEn": "Sea Where the Moon Sleeps",
+  "icon": "moon.stars.fill",
+  "waves": false,
+  "wide": false,
+  "objects": [
+    {
+      "type": "motes",
+      "at": [
+        120,
+        0
+      ],
+      "size": [
+        1220,
+        1011
+      ],
+      "count": 98,
+      "color": "ice",
+      "opacity": 0.94
+    },
+    {
+      "type": "meteor",
+      "path": [
+        [
+          399,
+          150
+        ],
+        [
+          1221,
+          566
+        ]
+      ],
+      "period": 22
+    },
+    {
+      "type": "clouds",
+      "at": [
+        20,
+        220
+      ],
+      "size": [
+        1400,
+        780
+      ],
+      "delta": [
+        460,
+        -18
+      ],
+      "period": 14,
+      "count": 7,
+      "alpha": 0.44,
+      "color": "ice"
+    },
+    {
+      "type": "clouds",
+      "at": [
+        200,
+        950
+      ],
+      "size": [
+        1160,
+        350
+      ],
+      "delta": [
+        340,
+        -10
+      ],
+      "period": 17,
+      "count": 6,
+      "alpha": 0.4,
+      "color": "amber"
+    },
+    {
+      "type": "light",
+      "at": [
+        1184,
+        1275
+      ],
+      "size": [
+        477,
+        429
+      ],
+      "color": "amber",
+      "period": 13,
+      "fade": [
+        0.015,
+        0.33,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        185,
+        1292
+      ],
+      "size": [
+        390,
+        169
+      ],
+      "color": "sun",
+      "period": 9,
+      "fade": [
+        0.015,
+        0.32,
+        0.04,
+        0.015
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        1116,
+        1359
+      ],
+      "size": [
+        127,
+        834
+      ],
+      "count": 93,
+      "color": "amber",
+      "delta": [
+        29,
+        13
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        46,
+        1491
+      ],
+      "size": [
+        349,
+        217
+      ],
+      "count": 48,
+      "color": "sun",
+      "delta": [
+        -12,
+        14
+      ]
+    },
+    {
+      "type": "water",
+      "at": [
+        538,
+        1363
+      ],
+      "size": [
+        499,
+        196
+      ],
+      "count": 42,
+      "color": "ice",
+      "delta": [
+        -45,
+        12
+      ],
+      "opacity": 0.46
+    },
+    {
+      "type": "water",
+      "at": [
+        450,
+        1642
+      ],
+      "size": [
+        647,
+        899
+      ],
+      "count": 109,
+      "color": "cyan",
+      "delta": [
+        -97,
+        39
+      ],
+      "opacity": 0.53
+    },
+    {
+      "type": "ripples",
+      "at": [
+        536,
+        1560
+      ],
+      "size": [
+        795,
+        805
+      ],
+      "color": "ice",
+      "count": 71,
+      "delta": [
+        24,
+        31
+      ],
+      "opacity": 0.85
+    },
+    {
+      "type": "lanterns",
+      "path": [
+        [
+          401,
+          1260
+        ],
+        [
+          1070,
+          54
+        ]
+      ],
+      "period": 46,
+      "count": 5,
+      "scale": 1.04,
+      "phase": 0.09
+    },
+    {
+      "type": "sailboat",
+      "path": [
+        [
+          649,
+          1375
+        ],
+        [
+          1500,
+          1545
+        ]
+      ],
+      "period": 73,
+      "phase": 0.54,
+      "scale": 0.39,
+      "color": "gold"
+    }
+  ]
+}

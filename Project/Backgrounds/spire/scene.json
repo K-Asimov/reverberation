@@ -1,0 +1,246 @@
+{
+  "order": 13,
+  "title": "야경 · 푸른 첨탑",
+  "titleEn": "Night View · Blue Spire",
+  "image": "spire",
+  "track": "spire",
+  "song": "저녁 등불",
+  "songEn": "Evening Lanterns",
+  "icon": "building.2.fill",
+  "waves": false,
+  "wide": true,
+  "objects": [
+    {
+      "type": "meteor",
+      "path": [
+        [
+          1670,
+          32
+        ],
+        [
+          1020,
+          365
+        ]
+      ],
+      "period": 22
+    },
+    {
+      "type": "flecks",
+      "at": [
+        120,
+        512
+      ],
+      "size": [
+        1670,
+        368
+      ],
+      "count": 106,
+      "color": "ice",
+      "delta": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "flecks",
+      "at": [
+        260,
+        54
+      ],
+      "size": [
+        1450,
+        318
+      ],
+      "count": 45,
+      "color": "white",
+      "delta": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "light",
+      "at": [
+        264,
+        718
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "light",
+      "at": [
+        359,
+        727
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "light",
+      "at": [
+        454,
+        806
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "light",
+      "at": [
+        1725,
+        813
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "light",
+      "at": [
+        617,
+        459
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "light",
+      "at": [
+        315,
+        441
+      ],
+      "size": [
+        135,
+        155
+      ],
+      "color": "gold",
+      "period": 4,
+      "maxPeriod": 9
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          717,
+          258
+        ],
+        [
+          935,
+          268
+        ],
+        [
+          1089,
+          263
+        ],
+        [
+          1190,
+          246
+        ]
+      ],
+      "period": 12
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          1830,
+          588
+        ],
+        [
+          1330,
+          536
+        ],
+        [
+          1010,
+          558
+        ],
+        [
+          587,
+          625
+        ],
+        [
+          35,
+          692
+        ]
+      ],
+      "period": 16,
+      "count": 5,
+      "size": [
+        52,
+        17
+      ],
+      "color": "ice",
+      "fade": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "transit",
+      "path": [
+        [
+          355,
+          500
+        ],
+        [
+          667,
+          482
+        ],
+        [
+          1010,
+          487
+        ],
+        [
+          1274,
+          465
+        ],
+        [
+          1780,
+          389
+        ]
+      ],
+      "period": 20,
+      "count": 4,
+      "size": [
+        52,
+        17
+      ],
+      "color": "gold",
+      "fade": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}
