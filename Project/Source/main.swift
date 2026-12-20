@@ -148,6 +148,7 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
     let view = Landscape(frame:.zero)
     let panel = Panel(contentRect:.zero,styleMask:[.borderless],backing:.buffered,defer:false)
     let mute = NSButton()
+    let expand = NSButton()
     var players = [AVAudioPlayer]()
     var muted = false
     var musicLevel = 2
@@ -287,7 +288,7 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
     func applicationDidFinishLaunching(_ notification:Notification){
         do { themes = try Theme.load() }
         catch { NSAlert(error:error).runModal(); NSApp.terminate(nil); return }
-        prefs.register(defaults:["size":1,"keys":0.4,"surf":0.4,"theme":1,"randomPlayback":true])
+        prefs.register(defaults:["size":1,"keys":0.4,"surf":0.4,"theme":1,"randomPlayback":true,"expanded":false])
         musicLevel = volumeLevel(prefs.float(forKey:"keys"))
         surfLevel = volumeLevel(prefs.float(forKey:"surf"))
         prefs.set(volumeValue(musicLevel), forKey:"keys")
@@ -397,6 +398,7 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
         }
         button(NSButton(),"shuffle",L10n.t("랜덤 선택","Shuffle"),#selector(shuffle),in:view.actionControls)
         button(NSButton(),"forward.end.fill",L10n.t("다음 곡","Next Track"),#selector(nextTrack),in:view.actionControls)
+        button(expand,"arrow.up.left.and.arrow.down.right",L10n.t("2배로 늘리기","Double Size"),#selector(toggleExpand),in:view.actionControls)
         let spacer = NSView()
         spacer.setContentHuggingPriority(.defaultLow, for: .horizontal)
         view.actionControls.addArrangedSubview(spacer)
@@ -512,13 +514,35 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
         let r = NSScreen.main!.visibleFrame
         panel.setFrameOrigin(NSPoint(x:r.maxX-panel.frame.width-18,y:r.minY+18))
     }
-    func setSize(_ index:Int){
-        let r = (panel.screen ?? NSScreen.main!).visibleFrame
-        let short = min(widths[index],(min(r.width,r.height)-36)*9/16)
+    func screenFrame() -> CGRect {
+        (panel.screen ?? NSScreen.main!).visibleFrame
+    }
+    func baseSize(_ index:Int) -> CGSize {
+        let r = screenFrame()
+        let short = min(widths[min(max(index,0),widths.count-1)],(min(r.width,r.height)-36)*9/16)
         let long = short*16/9
         let wide = themes[current].wide
-        let w = wide ? long : short
-        let h = wide ? short : long
+        return CGSize(width:wide ? long : short, height:wide ? short : long)
+    }
+    func expandedSize(_ index:Int) -> CGSize {
+        let base = baseSize(index)
+        return CGSize(width:base.width*2, height:base.height*2)
+    }
+    func canExpand() -> Bool {
+        let r = screenFrame()
+        let size = expandedSize(prefs.integer(forKey:"size"))
+        return size.width <= r.width-36 && size.height <= r.height-36
+    }
+    func setSize(_ index:Int){
+        if prefs.bool(forKey:"expanded") && !canExpand() { prefs.set(false,forKey:"expanded") }
+        let expanded = prefs.bool(forKey:"expanded") && canExpand()
+        let size = expanded ? expandedSize(index) : baseSize(index)
+        let w = size.width, h = size.height
+        expand.isHidden = !canExpand() && !expanded
+        let expandTitle = expanded ? L10n.t("1배로 돌리기","Return to 1x") : L10n.t("2배로 늘리기","Double Size")
+        expand.toolTip = expandTitle
+        expand.image = NSImage(systemSymbolName:expanded ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right", accessibilityDescription:expandTitle)
+        let r = screenFrame()
         let old = panel.frame
         // Anchor to the closest corner so orientation changes keep the window in place.
         let x = old.midX < r.midX ? old.minX : old.maxX-w
@@ -533,6 +557,14 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
         prefs.set(sender.tag,forKey:"size")
         setSize(sender.tag)
         markSize()
+    }
+    @objc func toggleExpand(){
+        guard canExpand() || prefs.bool(forKey:"expanded") else { return }
+        prefs.set(!prefs.bool(forKey:"expanded"),forKey:"expanded")
+        setSize(prefs.integer(forKey:"size"))
+    }
+    func windowDidChangeScreen(_ notification: Notification){
+        setSize(prefs.integer(forKey:"size"))
     }
     func windowDidMove(_ notification: Notification){
         prefs.set(NSStringFromPoint(panel.frame.origin),forKey:"windowOrigin")
