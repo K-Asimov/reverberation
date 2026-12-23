@@ -11,6 +11,10 @@ struct Theme: Decodable {
     video.flatMap { Bundle.main.url(forResource: $0, withExtension: "mp4") }
   }
   let waves, wide: Bool
+  let canvasHeight: CGFloat?
+  var canvasSize: CGSize {
+    wide ? CGSize(width: 1920, height: 1080) : CGSize(width: 1440, height: canvasHeight ?? 2560)
+  }
   let objects: [Effect]
 
   static func load() throws -> [Theme] {
@@ -19,7 +23,7 @@ struct Theme: Decodable {
     return try files.map { url in
       do {
         let t = try JSONDecoder().decode(Theme.self, from: Data(contentsOf: url))
-        guard t.video == nil || t.videoURL != nil,
+        guard t.canvasSize.height > 0, t.video == nil || t.videoURL != nil,
           Bundle.main.url(forResource: t.track, withExtension: "m4a") != nil,
           ["jpg", "png"].contains(where: {
             Bundle.main.url(forResource: t.image, withExtension: $0) != nil
@@ -40,7 +44,7 @@ struct Theme: Decodable {
 
   func render() -> CALayer {
     let scene = CALayer()
-    scene.bounds.size = wide ? CGSize(width: 1920, height: 1080) : CGSize(width: 1440, height: 2560)
+    scene.bounds.size = canvasSize
     scene.anchorPoint = .zero
     scene.contents = NSImage(named: image)?.cgImage(forProposedRect: nil, context: nil, hints: nil)
     scene.minificationFilter = .trilinear
@@ -59,15 +63,21 @@ struct Theme: Decodable {
 
 struct Effect: Decodable {
   enum Kind: String, Decodable {
+    case windmill, airship, skywhale, skydragon, wisp, cascade
     case balloon, lanterns, sailboat, fireflies, snow, smoke, train, contrail, surf, clouds, tide
     case light, transit, meteor, convoy, aurora, flecks, water, motes, ripples
     case seaStars, waves, sparkle, breeze, butterfly, stream, rings, beacon, patch, bird, swallow
   }
   enum Tint: String, Decodable {
     case white, cyan, gold, ice, mint, red, sun, amber, pink, yellow
+    case ivory, honey, blush, seafoam
     var ns: NSColor {
       switch self {
       case .white: return .white
+      case .ivory: return NSColor(srgbRed: 1, green: 0.97, blue: 0.86, alpha: 1)
+      case .honey: return NSColor(srgbRed: 1, green: 0.76, blue: 0.34, alpha: 1)
+      case .blush: return NSColor(srgbRed: 1, green: 0.68, blue: 0.65, alpha: 1)
+      case .seafoam: return NSColor(srgbRed: 0.45, green: 0.98, blue: 0.87, alpha: 1)
       case .cyan: return NSColor(srgbRed:0,green:0.78,blue:1,alpha:1)
       case .red: return .red
       case .yellow: return .systemYellow
@@ -101,6 +111,10 @@ struct Effect: Decodable {
     else { return false }
     let n = path?.count ?? 0
     switch type {
+    case .cascade: return n == 3 && (width ?? 1) > 0
+    case .windmill: return at != nil && (width ?? 1) > 0
+    case .wisp: return at != nil && (scale ?? 1) > 0
+    case .airship, .skywhale, .skydragon: return n == 2 && width != nil && (width ?? 0) > 0
     case .balloon, .lanterns, .sailboat: return n == 2 && (scale ?? 1) > 0
     case .train, .contrail: return n == 4 && (scale ?? 1) > 0
     case .surf: return n == 2 && (width ?? 1) > 0 && (count ?? 1) <= 8

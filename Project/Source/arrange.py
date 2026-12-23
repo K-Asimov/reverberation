@@ -31,6 +31,15 @@ firefly 2 4.05 16452451 63254155 16423251 102304 nylon reed felt 32135653 .24 hu
 hearth -3 3.69 14362511 46251345 14563251 103204 felt bell strings 85356853 .27 lilt
 skytrail 1 3.78 41536245 21453645 41652451 12304032 harp felt rhodes 56865323 .27 pulse
 starshore -1 4.50 64152641 24631545 61425641 100304002000 harp felt glass 86535231 .42 drift
+dragoncape 2 3.36 14532645 64124515 41362511 124032 harp flute strings 35896532 .31 lilt
+mirrorfalls -2 4.38 46125165 23165425 42635141 100304020400 felt celesta harp 86532568 .42 drift
+mossvale 5 3.71 16452541 43261425 61423451 103240 nylon reed felt 53235685 .23 lilt
+skyport -3 3.28 41526345 64213455 15624151 12043024 strings horn harp 15385632 .33 pulse
+pilgrim 4 4.08 62516425 41625345 24651451 10230400 harp cello flute 65323568 .35 hush
+elderwood 0 5.32 64231656 26413523 61432566 100020004000 cloud celesta cello 36853213 .48 drift
+cloudwall -1 3.93 15643245 43162515 46125341 12004302 felt horn strings 13568532 .36 pulse
+whitebay 3 3.54 14253641 62513425 41625141 132042 harp reed glass 85323565 .27 lilt
+runehill -4 3.82 64153625 24653145 64124511 10320430 oud flute horn 35682353 .31 pulse
 """
 album = {a[0]:a[1:] for a in map(str.split,scores.strip().splitlines())}
 def fade(x,a,r):
@@ -55,9 +64,17 @@ def sample(kind,n,dur):
     if kind in ('glass','mallet','bell'):
         k={'glass':.54,'mallet':2.25,'bell':.98}[kind]
         return (sin(p)+.28*sin(2*p)*exp(-t)+.185*sin(p*(3.99 if kind=='mallet' else 2.756))*exp(-t*2)+.066*sin(5.41*p)*exp(-t*4))*exp(-t*k)*fade(t,.007 if k>1 else .024,.53)
+    if kind=='celesta':
+        # Paired metal bars with a short, bright attack and a softer beating fundamental.
+        y=(sin(p)+.48*sin(1.002*p))*exp(-1.18*t)
+        y+=.37*sin(3.97*p)*exp(-3.7*t)+.12*sin(9.16*p)*exp(-7*t)
+        return .74*y*fade(t,.008,.36)
+    z=p+.16*sin(30*t)*np.minimum(t*1.8,1)
+    if kind=='horn':
+        swell=fade(t,.36,.46)
+        return .67*swell*(sin(z)+swell*(.43*sin(2*z)+.25*sin(3*z)+.10*sin(4*z)))
     if kind=='bass':
         return (sin(p)+.41*sin(2*p)+.12*sin(3*p))*exp(-.84*t)*fade(t,.043,.59)
-    z=p+.16*sin(30*t)*np.minimum(t*1.8,1)
     if kind in ('reed','flute','cello'):
         y=sin(z)+(.08 if kind=='flute' else .29)*sin(2*z)+.094*sin(3*z)
         if kind=='cello':
@@ -131,9 +148,9 @@ def render(name):
                 if i and pitch==prev:pitch=min((n for n in choices if n!=prev),key=lambda n:abs(n-target))
                 prev=pitch
                 voice=answer if s==3 or (s in (2,4) and j%2==0) or (s==5 and i==2) else lead
-                if voice=='cello' or s==3 and pitch>68:pitch-=12
+                if voice in ('cello','horn') or s==3 and pitch>68:pitch-=12
                 if voice=='bell' and pitch<66:pitch+=12
-                length=min(2.9,bar*((grid[i+1] if i+1<count else 1)-grid[i])+.13) if voice in ('flute','reed','cello') else bar+1 if voice in ('cloud','strings') else 4.8
+                length=min(2.9,bar*((grid[i+1] if i+1<count else 1)-grid[i])+.13) if voice in ('flute','reed','cello','horn') else bar+1 if voice in ('cloud','strings') else 4.8
                 note(t+bar*grid[i],voice,pitch,flow*(.059 if i==0 else .044),.21,length)
             if s in (1,4,5) and j in (1,5):
                 note(t+bar*.84,'harp',c[4]+12,.026,-.54)

@@ -1,0 +1,28 @@
+{
+  "order": 23,
+  "title": "거울 하늘 · 폭포 위의 집",
+  "titleEn": "Mirror Sky · Above the Falls",
+  "image": "mirrorfalls",
+  "track": "mirrorfalls",
+  "song": "거꾸로 흐르는 강",
+  "songEn": "The River Flows Up",
+  "icon": "drop.fill",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "clouds", "at": [485, 504], "size": [612, 331], "count": 5, "color": "white", "delta": [-243, -16], "period": 19, "alpha": 0.24},
+    {"type": "light", "at": [336, 1327], "size": [88, 88], "color": "amber", "period": 6, "fade": [0.04, 0.43, 0.16, 0.55, 0.04], "phase": 0},
+    {"type": "light", "at": [380, 1439], "size": [49, 49], "color": "sun", "period": 7, "fade": [0.04, 0.43, 0.16, 0.55, 0.04], "phase": 0.36},
+    {"type": "smoke", "at": [245, 1120], "delta": [-153, -255], "period": 10, "width": 52, "count": 10, "color": "white"},
+    {"type": "bird", "path": [[469, 684], [598, 575], [778, 623], [985, 597], [938, 684], [778, 793], [561, 738], [469, 684]], "scale": 0.39, "flap": 3.2, "period": 18, "phase": 0, "color": "ivory", "opacity": 0.88},
+    {"type": "smoke", "at": [880, 1712], "delta": [-68, -142], "period": 10, "width": 92, "count": 10, "color": "white"},
+    {"type": "breeze", "at": [-60, 1674], "size": [792, 267], "count": 27, "color": "ivory", "speed": 0.62},
+    {"type": "cascade", "path": [[682, 1396], [653, 1455], [628, 1530]], "width": 346, "count": 26, "period": 1.56},
+    {"type": "cascade", "path": [[881, 1417], [804, 1524], [781, 1653]], "width": 203, "count": 19, "period": 1.98},
+    {"type": "cascade", "path": [[1008, 1424], [968, 1490], [921, 1720]], "width": 92, "count": 10, "period": 2.15},
+    {"type": "cascade", "path": [[1230, 1459], [1152, 1544], [1107, 1732]], "width": 106, "count": 13, "period": 2.05},
+    {"type": "skywhale", "path": [[309, 687], [1119, 490]], "width": 226, "phase": 0.38, "period": 45, "amplitude": 45},
+    {"type": "wisp", "at": [554, 1495], "delta": [128, 49], "scale": 0.74, "color": "honey", "phase": 0.2, "period": 15, "flap": 0.47}
+  ]
+}

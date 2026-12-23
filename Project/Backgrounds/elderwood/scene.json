@@ -1,0 +1,27 @@
+{
+  "order": 27,
+  "title": "고목의 성 · 빛을 건너서",
+  "titleEn": "Elderwood · Bridge of Light",
+  "image": "elderwood",
+  "track": "elderwood",
+  "song": "뿌리 아래의 종소리",
+  "songEn": "Bells Beneath the Roots",
+  "icon": "sparkles",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "light", "at": [626, 515], "size": [157, 157], "color": "amber", "period": 6, "fade": [0.04, 0.43, 0.16, 0.55, 0.04], "phase": 0},
+    {"type": "light", "at": [678, 182], "size": [102, 102], "color": "sun", "period": 9, "fade": [0.04, 0.43, 0.16, 0.55, 0.04], "phase": 0.48},
+    {"type": "motes", "at": [723, 80], "size": [612, 884], "count": 68, "color": "amber", "delta": [-87, 171], "period": 8, "maxPeriod": 15, "opacity": 0.84},
+    {"type": "fireflies", "at": [350, 626], "size": [651, 581], "count": 24, "color": "honey", "delta": [68, 53], "period": 8, "scale": 0.87},
+    {"type": "fireflies", "at": [63, 1348], "size": [461, 420], "count": 24, "color": "honey", "delta": [68, 53], "period": 8, "scale": 0.87},
+    {"type": "fireflies", "at": [941, 1408], "size": [333, 257], "count": 24, "color": "honey", "delta": [68, 53], "period": 8, "scale": 0.87},
+    {"type": "smoke", "at": [686, 1763], "delta": [130, -301], "period": 10, "width": 138, "count": 10, "color": "ice"},
+    {"type": "water", "at": [638, 1746], "size": [189, 74], "count": 41, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "wisp", "at": [679, 1324], "delta": [282, 117], "scale": 1.34, "color": "seafoam", "phase": 0.49, "period": 17, "flap": 0.53},
+    {"type": "wisp", "at": [861, 1064], "delta": [145, 186], "scale": 0.76, "color": "honey", "phase": 0.19, "period": 15, "flap": 0.46},
+    {"type": "wisp", "at": [545, 1599], "delta": [194, 84], "scale": 0.9, "color": "ice", "phase": 0.63, "period": 18, "flap": 0.56},
+    {"type": "wisp", "at": [797, 660], "delta": [126, 71], "scale": 0.68, "color": "seafoam", "phase": 0.4, "period": 16, "flap": 0.51}
+  ]
+}

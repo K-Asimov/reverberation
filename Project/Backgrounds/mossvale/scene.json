@@ -1,0 +1,28 @@
+{
+  "order": 24,
+  "title": "잠든 용 · 이끼 골짜기",
+  "titleEn": "Sleeping Dragon · Moss Vale",
+  "image": "mossvale",
+  "track": "mossvale",
+  "song": "낮잠을 깨우는 시냇물",
+  "songEn": "Waking Brook",
+  "icon": "leaf.fill",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "clouds", "at": [902, 35], "size": [554, 353], "count": 5, "color": "white", "delta": [-295, -16], "period": 19, "alpha": 0.24},
+    {"type": "bird", "path": [[713, 366], [879, 197], [1112, 272], [1379, 231], [1319, 366], [1112, 535], [832, 450], [713, 366]], "scale": 0.38, "flap": 3.2, "period": 22, "phase": 0, "color": "ivory", "opacity": 0.88},
+    {"type": "smoke", "at": [674, 1534], "delta": [-107, -244], "period": 10, "width": 39, "count": 10, "color": "white"},
+    {"type": "smoke", "at": [484, 1715], "delta": [-168, -184], "period": 10, "width": 27, "count": 10, "color": "white"},
+    {"type": "water", "at": [908, 1630], "size": [41, 15], "count": 12, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "rings", "at": [929, 1641], "size": [86, 20], "period": 3, "count": 3, "alpha": 0.66, "stroke": 2},
+    {"type": "breeze", "at": [314, 576], "size": [856, 937], "count": 45, "color": "honey", "speed": 0.62},
+    {"type": "butterfly", "at": [861, 1750], "period": 11.08, "flap": 0.3897, "color": "honey", "phase": 0.27},
+    {"type": "butterfly", "at": [403, 1510], "period": 12.72, "flap": 0.43479999999999996, "color": "blush", "phase": 0.68},
+    {"type": "cascade", "path": [[946, 1500], [930, 1574], [929, 1634]], "width": 12, "count": 6, "period": 1.3},
+    {"type": "cascade", "path": [[1109, 1747], [1155, 1802], [1193, 1885]], "width": 22, "count": 7, "period": 1.44},
+    {"type": "wisp", "at": [773, 1182], "delta": [208, 86], "scale": 1, "color": "seafoam", "phase": 0.63, "period": 18, "flap": 0.56},
+    {"type": "wisp", "at": [454, 1351], "delta": [155, 119], "scale": 0.71, "color": "honey", "phase": 0.14, "period": 14, "flap": 0.45}
+  ]
+}

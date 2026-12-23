@@ -30,11 +30,15 @@ cat > "$dir/Info.plist" <<'PLIST'
 </array>
 <key>CFBundleExecutable</key><string>Janhyang</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleVersion</key><string>3</string>
 <key>CFBundleShortVersionString</key><string>0.1.0</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
 PLIST
+if [[ -n "${BUILD_NUMBER:-}" ]]; then
+    [[ "$BUILD_NUMBER" == <1-> ]] || { echo "Invalid BUILD_NUMBER" >&2; exit 1; }
+    plutil -replace CFBundleVersion -string "$BUILD_NUMBER" "$dir/Info.plist"
+fi
 swiftc -module-cache-path "${TMPDIR:-/tmp}/reverberation-modules" -O Source/main.swift Source/L10n.swift Source/Scene.swift Source/Flight.swift Source/Theme.swift Source/Video.swift Source/Weather.swift Source/Atmosphere.swift -o "$dir/MacOS/Janhyang"
 codesign --force --sign - "$app"
 codesign --verify --deep --strict "$app"

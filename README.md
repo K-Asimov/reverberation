@@ -11,9 +11,11 @@
 
 ![운해 · 황금빛 항로](docs/screenshots/citadel.png)
 
+[판타지 9개 장면](docs/screenshots/fantasy.png) · [판타지 음악 미리듣기](Project/MusicReview/Fantasy.m4a)
+
 ## 기능
 
-- 장면 22개를 메뉴나 방향키로 고른다.
+- 장면 31개를 메뉴나 방향키로 고른다.
 - 장면 음악을 반복 재생한다. 파도가 보이는 장면에서는 파도 소리도 따로 재생한다.
 - 배경 위에 실시간 효과를 올린다.
 - 음량은 0부터 5까지 칸으로 고른다. 음소거해도 움직임은 계속된다.
@@ -62,7 +64,7 @@ macOS에서 Xcode Command Line Tools가 필요하다. 저장소 루트에서 실
 
 빌드가 끝나면 저장소 루트에 `잔향.app`과 `잔향.zip`이 생긴다.
 
-`v0.1.0.1`처럼 `v<버전>.<빌드>` 태그를 푸시하면 GitHub Actions가 DMG를 만들어 [Releases](https://github.com/K-Asimov/reverberation/releases)에 올린다. 버전이 같아도 빌드 번호가 바뀌면 다시 빌드한다.
+`main`에 푸시하면 GitHub Actions가 실행 번호를 앱의 빌드 번호로 사용하고, `v<버전>.<빌드>` 태그와 DMG를 [Releases](https://github.com/K-Asimov/reverberation/releases)에 게시한다. 마지막 커밋 메시지에 `[skip release]`가 있으면 배포를 건너뛴다.
 
 ## 문서
 

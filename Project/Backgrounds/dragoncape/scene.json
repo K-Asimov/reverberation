@@ -1,0 +1,24 @@
+{
+  "order": 22,
+  "title": "용의 해안 · 흰 절벽의 마을",
+  "titleEn": "Dragon Coast · Chalk Cliffs",
+  "image": "dragoncape",
+  "track": "dragoncape",
+  "song": "꽃잎을 따라",
+  "songEn": "Where Petals Lead",
+  "icon": "wind",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1923.097,
+  "objects": [
+    {"type": "clouds", "at": [-45, 25], "size": [720, 370], "count": 5, "color": "white", "delta": [410, -16], "period": 19, "alpha": 0.24},
+    {"type": "water", "at": [5, 528], "size": [209, 176], "count": 39, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "water", "at": [765, 912], "size": [189, 27], "count": 19, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "breeze", "at": [-130, 1010], "size": [1220, 850], "count": 49, "color": "ivory", "speed": 0.62},
+    {"type": "butterfly", "at": [661, 1726], "period": 12.0, "flap": 0.415, "color": "honey", "phase": 0.5},
+    {"type": "butterfly", "at": [313, 1105], "period": 10.88, "flap": 0.3842, "color": "blush", "phase": 0.22},
+    {"type": "clouds", "at": [-50, 1170], "size": [670, 735], "count": 5, "color": "white", "delta": [275, -135], "period": 17, "alpha": 0.24},
+    {"type": "skydragon", "path": [[-145, 480], [1040, 97]], "width": 214, "phase": 0.43, "period": 42, "amplitude": 57},
+    {"type": "wisp", "at": [760, 1370], "delta": [243, 140], "scale": 0.85, "color": "seafoam", "phase": 0.22, "period": 15, "flap": 0.47}
+  ]
+}

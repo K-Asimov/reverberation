@@ -1,0 +1,22 @@
+{
+  "order": 25,
+  "title": "구름 항구 · 절벽 위의 성",
+  "titleEn": "Cloudport · Castle on the Crag",
+  "image": "skyport",
+  "track": "skyport",
+  "song": "바람을 싣는 배",
+  "songEn": "Windward",
+  "icon": "airplane",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1923.097,
+  "objects": [
+    {"type": "clouds", "at": [824, 8], "size": [748, 422], "count": 5, "color": "white", "delta": [356, -16], "period": 19, "alpha": 0.24},
+    {"type": "clouds", "at": [44, 1218], "size": [843, 678], "count": 5, "color": "pink", "delta": [498, -16], "period": 19, "alpha": 0.24},
+    {"type": "clouds", "at": [820, 1370], "size": [800, 434], "count": 5, "color": "white", "delta": [412, -16], "period": 19, "alpha": 0.24},
+    {"type": "bird", "path": [[1040, 834], [1130, 712], [1256, 766], [1400, 737], [1367, 834], [1256, 956], [1104, 895], [1040, 834]], "scale": 0.38, "flap": 3.2, "period": 17, "phase": 0, "color": "ivory", "opacity": 0.88},
+    {"type": "bird", "path": [[1124, 728], [1188, 628], [1278, 672], [1381, 648], [1357, 728], [1278, 828], [1170, 778], [1124, 728]], "scale": 0.24, "flap": 3.6, "period": 19, "phase": 0.4, "color": "ivory", "opacity": 0.88},
+    {"type": "airship", "path": [[741, 642], [1640, 306]], "width": 252, "phase": 0.44, "period": 52, "amplitude": 38},
+    {"type": "airship", "path": [[729, 1202], [1512, 926]], "width": 127, "phase": 0.52, "period": 62, "amplitude": 30}
+  ]
+}

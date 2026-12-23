@@ -1,0 +1,23 @@
+{
+  "order": 29,
+  "title": "백탑만 · 여름의 성",
+  "titleEn": "White Bay · Summer Keep",
+  "image": "whitebay",
+  "track": "whitebay",
+  "song": "돛에 닿는 햇살",
+  "songEn": "Sun on the Sails",
+  "icon": "sailboat.fill",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "clouds", "at": [239, 51], "size": [778, 537], "count": 5, "color": "white", "delta": [426, -16], "period": 19, "alpha": 0.24},
+    {"type": "sparkle", "at": [906, 1132], "size": [277, 147], "count": 52, "color": "white"},
+    {"type": "water", "at": [1187, 1240], "size": [224, 123], "count": 41, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "water", "at": [1150, 878], "size": [245, 57], "count": 29, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "breeze", "at": [-115, 1404], "size": [1131, 501], "count": 43, "color": "ivory", "speed": 0.62},
+    {"type": "butterfly", "at": [968, 1647], "period": 11.04, "flap": 0.3886, "color": "honey", "phase": 0.26},
+    {"type": "airship", "path": [[90, 475], [1545, 142]], "width": 176, "phase": 0.33, "period": 63, "amplitude": 49},
+    {"type": "wisp", "at": [952, 1528], "delta": [179, 65], "scale": 0.78, "color": "blush", "phase": 0.53, "period": 17, "flap": 0.54}
+  ]
+}

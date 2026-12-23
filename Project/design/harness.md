@@ -1,6 +1,6 @@
 # 잔향 harness
 
-대상: 잔향 0.1.0(2).
+대상: 잔향 0.1.0(3).
 
 이 프로젝트에는 별도 XCTest 타깃이 없다. 검증은 빌드 스크립트, 실행 파일의 장면 검사, 화면 캡처, 음원 측정으로 한다.
 
@@ -16,12 +16,12 @@
 장면 검사의 기대 출력:
 
 ```
-22 scenes, 194 objects
+31 scenes, 290 objects
 ```
 
 장면 수나 효과 수를 바꾸면 이 문서와 [개발사양.md](개발사양.md)의 숫자를 함께 고친다.
 
-기대 버전은 `0.1.0`, 빌드는 `2`이다.
+기대 버전은 `0.1.0`, 빌드는 `3`이다.
 
 ## 2. 빌드 harness
 
@@ -41,7 +41,7 @@
 
 빌드가 실패하면 루트 앱을 성공한 결과로 보지 않는다. `set -eu`이므로 중간 명령 실패 시 스크립트가 멈춘다.
 
-GitHub Actions의 릴리스 워크플로도 같은 스크립트를 실행한다. 태그는 `v<버전>.<빌드>`다. 성공 조건은 빌드 종료 코드 0, `--render-scenes` 통과, 태그와 앱 버전·빌드 일치, DMG 생성, GitHub Release 업로드다.
+`main`에 푸시하면 GitHub Actions가 실행 번호를 앱의 빌드 번호로 사용하고, `v<버전>.<빌드>` 태그와 DMG를 [Releases](https://github.com/K-Asimov/reverberation/releases)에 게시한다. 마지막 커밋 메시지에 `[skip release]`가 있으면 배포를 건너뛴다.
 
 추가 확인:
 
@@ -65,7 +65,7 @@ APP="잔향.app/Contents/MacOS/Janhyang"
 `--render-scenes`는 장면마다 레이어를 만들고, 배경 그림이 있는지와 각 효과 레이어에 하위 레이어가 있는지를 본다. 출력 예:
 
 ```
-22 scenes, 194 objects
+31 scenes, 290 objects
 citadel 13
 ```
 
@@ -140,9 +140,9 @@ ls 잔향.app/Contents/Resources/*.m4a | wc -l
 
 기대값:
 
-- Scenes JSON 22개
-- PNG 24개. 장면 배경 22개와 `clipper.png`, `balloon.png`
-- M4A 23개. 장면 음악 22개와 `surf.m4a`
+- Scenes JSON 31개
+- PNG 36개. 장면 배경 31개와 `clipper.png`, `balloon.png`, `airship.png`, `skywhale.png`, `skydragon.png`
+- M4A 32개. 장면 음악 31개와 `surf.m4a`
 - MP4 0개
 
 `Backgrounds`에서 장면을 지우면 다시 빌드한 앱에도 그 장면이 없어야 한다.

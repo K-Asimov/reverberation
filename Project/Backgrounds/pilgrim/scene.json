@@ -1,0 +1,23 @@
+{
+  "order": 26,
+  "title": "순례길 · 흰 탑을 향해",
+  "titleEn": "Pilgrim Trail · White Tower",
+  "image": "pilgrim",
+  "track": "pilgrim",
+  "song": "풀밭의 발걸음",
+  "songEn": "Footsteps in the Grass",
+  "icon": "figure.walk",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "clouds", "at": [294, 235], "size": [955, 255], "count": 5, "color": "white", "delta": [410, -16], "period": 19, "alpha": 0.24},
+    {"type": "bird", "path": [[448, 394], [676, 228], [996, 302], [1362, 262], [1279, 394], [996, 560], [612, 477], [448, 394]], "scale": 0.47, "flap": 3.2, "period": 22, "phase": 0, "color": "ivory", "opacity": 0.88},
+    {"type": "bird", "path": [[359, 446], [631, 302], [1012, 366], [1448, 331], [1349, 446], [1012, 590], [555, 518], [359, 446]], "scale": 0.31, "flap": 3.6300000000000003, "period": 22, "phase": 0.43, "color": "ivory", "opacity": 0.88},
+    {"type": "breeze", "at": [-256, 1185], "size": [1275, 747], "count": 52, "color": "honey", "speed": 0.62},
+    {"type": "butterfly", "at": [781, 1610], "period": 12.84, "flap": 0.4381, "color": "blush", "phase": 0.71},
+    {"type": "skydragon", "path": [[187, 576], [1600, 148]], "width": 186, "phase": 0.48, "period": 53, "amplitude": 42},
+    {"type": "wisp", "at": [510, 1503], "delta": [206, 104], "scale": 0.85, "color": "seafoam", "phase": 0.39, "period": 16, "flap": 0.51},
+    {"type": "water", "at": [563, 1027], "size": [32, 57], "count": 14, "color": "seafoam", "delta": [6, 18]}
+  ]
+}

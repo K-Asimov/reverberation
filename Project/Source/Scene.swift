@@ -83,6 +83,10 @@ extension Effect {
       convoy(
         scene, from: points[0], to: points[1], count: total, duration: seconds, scale: scale ?? 1)
     case .aurora: auroraCurtains(scene, self, points[0], points[1], total)
+    case .windmill: windmill(in: scene, at: origin, seconds: seconds)
+    case .wisp: wisp(in: scene, at: origin, seconds: seconds)
+    case .airship, .skywhale, .skydragon: glide(in: scene, from: points[0], to: points[1], seconds: seconds)
+    case .cascade: cascade(in: scene, points: points, count: total, seconds: seconds)
     case .balloon:
       guard let image = NSImage(named: "balloon")?.cgImage(forProposedRect: nil, context: nil, hints: nil)
       else { return }

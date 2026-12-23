@@ -483,3 +483,67 @@ extension Effect {
     }
   }
 }
+
+extension Effect {
+  // Tapered washes move along the painted fall. The lip and the spray stay in place.
+  func cascade(in scene: CALayer, points: [CGPoint], count: Int, seconds: Double) {
+    let span = width ?? 80
+    let a = points[0], b = points[1], c = points[2]
+    for i in 0..<count {
+      let u = (CGFloat(i) + 0.5) / CGFloat(count)
+      let p = (Double(i) * 0.618).truncatingRemainder(dividingBy: 1)
+      let duration = seconds * (0.84 + p * 0.32)
+      let w = min(span, max(6, span * 3.5 / CGFloat(count))) * (0.8 + p * 0.45)
+      let wash = CAGradientLayer()
+      wash.type = .radial
+      wash.startPoint = CGPoint(x: 0.5, y: 0.5)
+      wash.endPoint = CGPoint(x: 1, y: 1)
+      wash.bounds.size = CGSize(width: w, height: min(88, w * 3.7))
+      let hue = i % 4 == 0 ? NSColor(srgbRed: 0.18, green: 0.72, blue: 0.79, alpha: 1) : .white
+      wash.colors = [hue.cgColor, hue.withAlphaComponent(0.45).cgColor,
+                     hue.withAlphaComponent(0).cgColor]
+      scene.addSublayer(wash)
+      var positions = [NSValue]()
+      var angles = [CGFloat]()
+      for k in 0...12 {
+        let time = CGFloat(k) / 12
+        let t = 0.46 * time + 0.54 * time * time
+        let q = 1 - t
+        let x = q*q*a.x + 2*q*t*b.x + t*t*c.x + (u - 0.5) * span
+        let y = q*q*a.y + 2*q*t*b.y + t*t*c.y
+        positions.append(NSValue(point: CGPoint(x: x, y: y)))
+        angles.append(-atan2(q*(b.x-a.x) + t*(c.x-b.x), q*(b.y-a.y) + t*(c.y-b.y)))
+      }
+      loop(wash, "position", positions, duration, p)
+      loop(wash, "transform.rotation.z", angles, duration, p)
+      loop(wash, "opacity", [0, 0.48, 0.32, 0.41, 0.19, 0], duration, p)
+    }
+  }
+
+  func windmill(in scene: CALayer, at hub: CGPoint, seconds: Double) {
+    let r = width ?? 68
+    let rotor = CALayer()
+    rotor.position = hub
+    scene.addSublayer(rotor)
+    let wood = NSColor(srgbRed: 0.29, green: 0.19, blue: 0.17, alpha: 1).cgColor
+    for i in 0..<4 {
+      let sail = CAShapeLayer()
+      let cloth = CGMutablePath()
+      cloth.addLines(between: [CGPoint(x: 0, y: 0), CGPoint(x: r, y: 0),
+                               CGPoint(x: r - 2, y: -14), CGPoint(x: 17, y: -7),
+                               CGPoint(x: 17, y: 0)])
+      cloth.closeSubpath()
+      sail.path = cloth
+      sail.fillColor = NSColor(srgbRed: 1, green: 0.88, blue: 0.64, alpha: 1).cgColor
+      sail.strokeColor = wood
+      sail.lineWidth = 2.5
+      sail.setAffineTransform(CGAffineTransform(rotationAngle: CGFloat(i) * .pi / 2))
+      rotor.addSublayer(sail)
+    }
+    let axle = CAShapeLayer()
+    axle.path = CGPath(ellipseIn: CGRect(x: -6, y: -6, width: 12, height: 12), transform: nil)
+    axle.fillColor = wood
+    rotor.addSublayer(axle)
+    loop(rotor, "transform.rotation.z", [0, 2 * Double.pi], seconds)
+  }
+}

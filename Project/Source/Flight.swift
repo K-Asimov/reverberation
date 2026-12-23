@@ -85,7 +85,7 @@ func addFlight(to scene: CALayer, object: Effect, points: [CGPoint]) {
     let plumage = CALayer()
     plumage.setAffineTransform(CGAffineTransform(scaleX: scale, y: scale))
     bird.addSublayer(plumage)
-    let ink = NSColor(red: 0.04, green: 0.15, blue: 0.26, alpha: 0.95).cgColor
+    let ink = object.color?.ns.cgColor ?? NSColor(red: 0.04, green: 0.15, blue: 0.26, alpha: 0.95).cgColor
     for side: CGFloat in [-1, 1] {
       let l = CAShapeLayer()
       l.fillColor = silhouette ? ink : NSColor.white.cgColor
@@ -109,5 +109,66 @@ func addFlight(to scene: CALayer, object: Effect, points: [CGPoint]) {
     animate(
       bird, "transform.scale", [1, 0.92, 0.8, 0.72, 0.77, 0.86, 0.98, 1],
       duration)
+  }
+}
+
+extension Effect {
+  func glide(in scene: CALayer, from a: CGPoint, to b: CGPoint, seconds: Double) {
+    guard let image = NSImage(named: type.rawValue)?.cgImage(forProposedRect: nil, context: nil, hints: nil),
+          let w = width else { return }
+    let sprite = CALayer()
+    sprite.contents = image
+    sprite.minificationFilter = .trilinear
+    sprite.bounds.size = CGSize(width: w, height: w * CGFloat(image.height) / CGFloat(image.width))
+    scene.addSublayer(sprite)
+    let p = phase ?? 0
+    let lift = amplitude ?? 34
+    let route = (0...48).map { index -> NSValue in
+      let t = CGFloat(index) / 48
+      return NSValue(point: CGPoint(x: a.x + (b.x - a.x) * t,
+                                    y: a.y + (b.y - a.y) * t + lift * sin(4 * .pi * t)))
+    }
+    loop(sprite, "position", route, seconds, p)
+    let bank = type == .airship ? 0.038 : 0.11
+    loop(sprite, "transform.rotation.z", [bank, 0, -bank, 0, bank], seconds / 2, 2*p)
+    loop(sprite, "opacity", [0, 1, 1, 1, 1, 1, 1, 0], seconds, p)
+  }
+
+  func wisp(in scene: CALayer, at origin: CGPoint, seconds: Double) {
+    let spirit = CALayer()
+    scene.addSublayer(spirit)
+    let hue = color?.ns ?? .white
+    let p = phase ?? 0
+    let zoom = scale ?? 1
+    spirit.setAffineTransform(CGAffineTransform(scaleX: zoom, y: zoom))
+    for side: CGFloat in [-1, 1] {
+      let wing = CAShapeLayer()
+      let path = CGMutablePath()
+      path.move(to: .zero)
+      path.addQuadCurve(to: CGPoint(x: 30 * side, y: -24), control: CGPoint(x: 7 * side, y: -25))
+      path.addQuadCurve(to: .zero, control: CGPoint(x: 26 * side, y: -1))
+      wing.path = path
+      wing.fillColor = hue.withAlphaComponent(0.85).cgColor
+      wing.strokeColor = NSColor.white.cgColor
+      spirit.addSublayer(wing)
+      loop(wing, "transform.rotation.z", [0, side * 0.98, 0], flap ?? 0.48, p)
+    }
+    let core = CAGradientLayer()
+    core.type = .radial
+    core.startPoint = CGPoint(x: 0.5, y: 0.5)
+    core.endPoint = CGPoint(x: 1, y: 1)
+    core.frame = CGRect(x: -45, y: -45, width: 90, height: 90)
+    core.colors = [NSColor.white.cgColor, NSColor.white.cgColor, hue.cgColor,
+                   hue.withAlphaComponent(0).cgColor]
+    core.locations = [0, 0.12, 0.19, 1]
+    spirit.addSublayer(core)
+    loop(core, "opacity", [0.68, 1, 0.68], 2.7, p)
+    let drift = delta ?? CGPoint(x: 140, y: 60)
+    let route = (0...64).map { k -> NSValue in
+      let t = CGFloat(k) * .pi / 32
+      return NSValue(point: CGPoint(x: origin.x + drift.x * sin(t),
+                                    y: origin.y + drift.y * sin(2*t) + 12 * cos(5*t)))
+    }
+    loop(spirit, "position", route, seconds, p)
   }
 }

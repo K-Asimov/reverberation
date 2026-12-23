@@ -1,0 +1,22 @@
+{
+  "order": 28,
+  "title": "운벽 · 붉은 지붕의 왕국",
+  "titleEn": "Cloud Ramparts · Red Roofs",
+  "image": "cloudwall",
+  "track": "cloudwall",
+  "song": "구름 너머의 나팔",
+  "songEn": "Call Beyond the Clouds",
+  "icon": "cloud.fill",
+  "waves": false,
+  "wide": false,
+  "canvasHeight": 1920.0,
+  "objects": [
+    {"type": "clouds", "at": [430, 524], "size": [1030, 620], "count": 5, "color": "white", "delta": [-479, -16], "period": 19, "alpha": 0.24},
+    {"type": "clouds", "at": [241, 264], "size": [1060, 408], "count": 5, "color": "white", "delta": [-321, -16], "period": 19, "alpha": 0.24},
+    {"type": "water", "at": [348, 1010], "size": [23, 97], "count": 15, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "water", "at": [455, 1240], "size": [65, 27], "count": 17, "color": "seafoam", "delta": [-12, 14], "period": 2, "maxPeriod": 5},
+    {"type": "breeze", "at": [126, 1594], "size": [1222, 340], "count": 45, "color": "honey", "speed": 0.62},
+    {"type": "skywhale", "path": [[-182, 466], [1520, 154]], "width": 250, "phase": 0.36, "period": 55, "amplitude": 59},
+    {"type": "skywhale", "path": [[-317, 604], [1400, 258]], "width": 113, "phase": 0.35, "period": 55, "amplitude": 43}
+  ]
+}

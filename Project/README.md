@@ -1,6 +1,24 @@
 # 잔향 0.1.0 배경 보관과 영상 포맷
 
-[설계 문서](design/README.md) · [기존 21곡 미리듣기와 측정 결과](MusicReview/Album.md) · 합성 악기로 편곡한 84분 38초의 스테레오 ALAC 음원을 장면별로 반복한다.
+[설계 문서](design/README.md) · [기존 21곡 미리듣기와 측정 결과](MusicReview/Album.md) · 합성 악기로 편곡한 117분 41초의 스테레오 ALAC 음원을 장면별로 반복한다.
+
+## 판타지
+
+[아홉 장면 한눈에 보기](../docs/screenshots/fantasy.png) · [8초 움직임 미리보기](../docs/screenshots/fantasy-motion.mp4) · [90초 음악 미리듣기](MusicReview/Fantasy.m4a)
+
+판타지 장면은 그림을 자르지 않고 원본 비율로 표시한다. 미리듣기는 각 곡의 34초 지점부터 10초씩 메뉴 순서대로 이어 놓았다. 전체 곡은 총 33분 4초이며 통합 음량은 각각 −20 LUFS다.
+
+| 시작 | 장면 | 음악 | 움직임 |
+|---|---|---|---|
+| 0:00 | [용의 해안 · 흰 절벽의 마을](Backgrounds/dragoncape/scene.json) | [꽃잎을 따라](Backgrounds/dragoncape/dragoncape.m4a) | 흰 날개용, 꽃잎, 물빛 정령 |
+| 0:10 | [거울 하늘 · 폭포 위의 집](Backgrounds/mirrorfalls/scene.json) | [거꾸로 흐르는 강](Backgrounds/mirrorfalls/mirrorfalls.m4a) | 하늘고래, 폭포와 물안개, 굴뚝 연기 |
+| 0:20 | [잠든 용 · 이끼 골짜기](Backgrounds/mossvale/scene.json) | [낮잠을 깨우는 시냇물](Backgrounds/mossvale/mossvale.m4a) | 용의 턱 아래 시냇물, 정령, 나비 |
+| 0:30 | [구름 항구 · 절벽 위의 성](Backgrounds/skyport/scene.json) | [바람을 싣는 배](Backgrounds/skyport/skyport.m4a) | 날개 달린 범선 두 척, 갈매기, 구름 |
+| 0:40 | [순례길 · 흰 탑을 향해](Backgrounds/pilgrim/scene.json) | [풀밭의 발걸음](Backgrounds/pilgrim/pilgrim.m4a) | 흰 날개용, 풀밭의 정령과 꽃잎 |
+| 0:50 | [고목의 성 · 빛을 건너서](Backgrounds/elderwood/scene.json) | [뿌리 아래의 종소리](Backgrounds/elderwood/elderwood.m4a) | 숲의 정령, 반딧불, 물안개 |
+| 1:00 | [운벽 · 붉은 지붕의 왕국](Backgrounds/cloudwall/scene.json) | [구름 너머의 나팔](Backgrounds/cloudwall/cloudwall.m4a) | 하늘고래 두 마리, 구름, 강물 |
+| 1:10 | [백탑만 · 여름의 성](Backgrounds/whitebay/scene.json) | [돛에 닿는 햇살](Backgrounds/whitebay/whitebay.m4a) | 하늘을 나는 범선, 윤슬, 나비 |
+| 1:20 | [룬 봉우리 · 풍차 마을](Backgrounds/runehill/scene.json) | [바람의 문자](Backgrounds/runehill/runehill.m4a) | 풍차 날개, 봉우리의 룬 문자, 모닥불, 폭포 |
 
 ## 은하수 해변 · 오로라의 밤
 
@@ -55,11 +73,11 @@
 
 ## 권장 구성
 
-전체 22개 장면은 PNG, scene.json의 objects, M4A로 구성한다. 열차와 비행운은 path에 시작점, 제어점 두 개, 끝점을 순서대로 넣는다. 눈과 반딧불은 at과 size로 배치 범위를, delta로 이동 폭을, count로 개수를 설정한다. 굴뚝 연기는 at에서 delta 방향으로 퍼진다.
+전체 31개 장면은 PNG, scene.json의 objects, M4A로 구성한다. 열차와 비행운은 path에 시작점, 제어점 두 개, 끝점을 순서대로 넣는다. 눈과 반딧불은 at과 size로 배치 범위를, delta로 이동 폭을, count로 개수를 설정한다. 굴뚝 연기는 at에서 delta 방향으로 퍼진다.
 
 | 용도 | 파일 | 선택 이유 |
 |---|---|---|
-| 최종 배경 | PNG 22장 | 재압축 손실 없이 현재 색과 구도를 보존한다. |
+| 최종 배경 | PNG 31장 | 재압축 손실 없이 현재 색과 구도를 보존한다. |
 | 배포 용량 절감 후보 | 무손실 WebP | 이번 비교에서 PNG보다 약 25% 작고 디코딩한 픽셀이 일치했다. |
 | 선택 기능 (현재 미사용) | 무음 H.264 MP4, 1080×1920 또는 1920×1080, 24fps | AVPlayerLooper로 재생한다. |
 | 음악과 환경음 | ALAC M4A | 영상 길이와 무관하게 반복하고 파도 음량을 분리한다. |
@@ -81,7 +99,7 @@ WebP는 cwebp의 lossless 옵션으로 ICC 프로필을 보존했다. JPEG와 HE
 
 ## 영상 추가 시 확인 사항
 
-- 가로 16:9, 세로 9:16 구도를 유지한다. 원본을 확대하는 대신 목표 해상도에서 렌더링한다.
+- 가로 16:9, 세로 9:16 또는 판타지 장면의 원본 구도를 유지한다. 원본을 확대하는 대신 목표 해상도에서 렌더링한다.
 - 15~30초 루프부터 시험한다. 첫 프레임과 마지막 프레임 사이에서 움직임이 자연스럽게 이어지는지 확인한다. 4 Mbps로 20초를 인코딩하면 용량은 대략 10 MB다.
 - [해안 도시](Backgrounds/coastalcity/scene.json)는 정지 배경에 열차와 햇빛, 수면 반사를 실시간으로 올린다. 전자피아노와 브러시 리듬으로 편곡했다.
 - scene.json의 선택 항목 `video`에 확장자를 뺀 MP4 이름을 등록한다. 창을 숨기거나 움직임을 정지하면 영상이 멈춘다. 소리는 별도로 제어한다. 각각 다시 시작하면 두 트랙의 재생 위치가 다를 수 있다.
@@ -94,7 +112,7 @@ WebP는 cwebp의 lossless 옵션으로 ICC 프로필을 보존했다. JPEG와 HE
 
 저장소 루트에서 `./Project/build.sh`를 실행하면 잔향.app과 배포용 잔향.zip을 함께 만든다. 별도 출력 폴더를 첫 번째 인수로 지정할 수도 있다. 빌드는 임시 폴더에서 새 번들을 만들고 서명과 장면 설정을 검사한 뒤 기존 앱과 ZIP을 교체한다. 따라서 Backgrounds에서 지운 파일은 앱에 남지 않는다. ZIP은 `ditto -c -k --norsrc --keepParent`로 만든다. 번들 ID는 `local.asimov.reverberation`이다.
 
-`v0.1.0.1`처럼 `v<버전>.<빌드>` 태그를 푸시하면 GitHub Actions가 macOS에서 같은 스크립트로 앱을 만들고 DMG를 [Releases](https://github.com/K-Asimov/reverberation/releases)에 올린다. 버전이 같아도 빌드 번호가 바뀌면 새 태그로 다시 빌드한다. 태그의 버전과 빌드는 앱의 `Info.plist`와 같아야 한다.
+`main`에 푸시하면 GitHub Actions가 실행 번호를 앱의 빌드 번호로 사용하고, `v<버전>.<빌드>` 태그와 DMG를 [Releases](https://github.com/K-Asimov/reverberation/releases)에 게시한다. 마지막 커밋 메시지에 `[skip release]`가 있으면 배포를 건너뛴다.
 
 1. [Latest Release](https://github.com/K-Asimov/reverberation/releases/latest)에서 `Janhyang-<버전>.<빌드>.dmg`를 받는다.
 2. DMG를 열고 `잔향.app`을 Applications 폴더로 옮긴다.
@@ -102,4 +120,4 @@ WebP는 cwebp의 lossless 옵션으로 ICC 프로필을 보존했다. JPEG와 HE
 
 서명은 ad-hoc이다. macOS가 실행을 막으면 시스템 설정 → 개인정보 보호 및 보안에서 확인 후 열기를 누른다. 이 확인은 한 번만 하면 된다.
 
-음원은 이미 포함되어 있다. NumPy, SciPy, FFmpeg가 설치된 환경에서 `python3 Project/Source/arrange.py /tmp/janhyang-audio`를 실행하면 21곡을 합성하고 ‘풀잎 사이로’는 MusicReview/Picnic.m4a에서 복사한다. 결과를 검토한 뒤 각 장면 폴더의 동명 파일을 교체하고 다시 빌드한다. `Project/Source/sound.sh`는 파도 소리를 만든다. ambient.sh는 구버전 비교용이다.
+음원은 이미 포함되어 있다. NumPy, SciPy, FFmpeg가 설치된 환경에서 `python3 Project/Source/arrange.py /tmp/janhyang-audio`를 실행하면 30곡을 합성하고 ‘풀잎 사이로’는 MusicReview/Picnic.m4a에서 복사한다. 결과를 검토한 뒤 각 장면 폴더의 동명 파일을 교체하고 다시 빌드한다. `Project/Source/sound.sh`는 파도 소리를 만든다. ambient.sh는 구버전 비교용이다.

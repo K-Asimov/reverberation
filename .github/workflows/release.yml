@@ -2,9 +2,7 @@ name: Build and Release DMG
 
 on:
   push:
-    tags:
-      # v<version>.<build>. Same version with a new build number is a new tag, so the DMG builds again.
-      - 'v*.*.*.*'
+    branches: [main]
 
 jobs:
   release:
@@ -15,20 +13,12 @@ jobs:
     permissions:
       contents: write
 
+    env:
+      BUILD_NUMBER: ${{ github.run_number }}
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-
-      - name: Extract version and build from tag
-        run: |
-          TAG=${GITHUB_REF_NAME}
-          if [[ ! "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)\.([0-9]+)$ ]]; then
-            echo "Tag must be v<version>.<build>, for example v0.1.0.1"
-            exit 1
-          fi
-          echo "VERSION=${BASH_REMATCH[1]}" >> $GITHUB_ENV
-          echo "BUILD=${BASH_REMATCH[2]}" >> $GITHUB_ENV
-          echo "DMG_NAME=Janhyang-${BASH_REMATCH[1]}.${BASH_REMATCH[2]}.dmg" >> $GITHUB_ENV
 
       - name: Build App
         run: ./Project/build.sh
@@ -39,8 +29,9 @@ jobs:
           "잔향.app/Contents/MacOS/Janhyang" --render-scenes
           SHORT=$(defaults read "$PWD/잔향.app/Contents/Info.plist" CFBundleShortVersionString)
           BUILD_PLIST=$(defaults read "$PWD/잔향.app/Contents/Info.plist" CFBundleVersion)
-          test "$SHORT" = "$VERSION"
-          test "$BUILD_PLIST" = "$BUILD"
+          test "$BUILD_PLIST" = "$BUILD_NUMBER"
+          echo "TAG=v$SHORT.$BUILD_NUMBER" >> "$GITHUB_ENV"
+          echo "DMG_NAME=Janhyang-$SHORT.$BUILD_NUMBER.dmg" >> "$GITHUB_ENV"
 
       - name: Prepare DMG
         run: |
@@ -69,6 +60,9 @@ jobs:
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ env.TAG }}
+          target_commitish: ${{ github.sha }}
+          fail_on_unmatched_files: true
           files: ${{ env.DMG_NAME }}
           generate_release_notes: true
         env:

@@ -175,9 +175,10 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
     }
     func library(){
         for (i,t) in themes.enumerated(){
-            if i > 0 && t.wide && !themes[i-1].wide {
+            if i > 0 && t.wide != themes[i-1].wide {
                 menu.addItem(.separator())
-                menu.addItem(withTitle:L10n.t("파노라마","Panorama"),action:nil,keyEquivalent:"")
+                let heading = t.wide ? L10n.t("파노라마","Panorama") : L10n.t("판타지","Fantasy")
+                menu.addItem(withTitle:heading,action:nil,keyEquivalent:"")
             }
             let entry = item(t.displayTitle,#selector(selectTheme(_:)))
             entry.tag = i
@@ -519,10 +520,11 @@ class App:NSObject, NSApplicationDelegate, NSWindowDelegate {
     }
     func baseSize(_ index:Int) -> CGSize {
         let r = screenFrame()
-        let short = min(widths[min(max(index,0),widths.count-1)],(min(r.width,r.height)-36)*9/16)
-        let long = short*16/9
-        let wide = themes[current].wide
-        return CGSize(width:wide ? long : short, height:wide ? short : long)
+        let canvas = themes[current].canvasSize
+        let requested = widths[min(max(index,0),widths.count-1)]
+        let scale = min(requested / min(canvas.width,canvas.height),
+                        (min(r.width,r.height)-36) / max(canvas.width,canvas.height))
+        return CGSize(width:canvas.width*scale, height:canvas.height*scale)
     }
     func expandedSize(_ index:Int) -> CGSize {
         let base = baseSize(index)
